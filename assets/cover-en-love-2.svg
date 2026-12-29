@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e2247"/>
+      <stop offset="40%" stop-color="#6b3e62"/>
+      <stop offset="72%" stop-color="#d97b5d"/>
+      <stop offset="100%" stop-color="#ffcf8c"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.98"/>
+      <stop offset="42%" stop-color="#ffbe5c" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff9944" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#sky)"/>
+  <!-- Twilight Clouds -->
+  <ellipse cx="170" cy="210" rx="140" ry="20" fill="#a85970" opacity="0.45"/>
+  <ellipse cx="445" cy="165" rx="130" ry="18" fill="#82466e" opacity="0.42"/>
+  <!-- Sunset Horizon -->
+  <circle cx="300" cy="495" r="88" fill="#fff0bf" opacity="0.82"/>
+  <!-- Distant Maple Trees Silhouette -->
+  <path d="M0 500 Q110 435 215 492 T425 468 T600 495 L600 600 L0 600 Z" fill="#4f2333"/>
+  <!-- Vintage Station Platform Canopy -->
+  <polygon points="0,120 420,240 420,262 0,165" fill="#1e1526"/>
+  <rect x="78" y="162" width="16" height="445" fill="#1e1526"/>
+  <rect x="292" y="216" width="14" height="390" fill="#1e1526"/>
+  <!-- Warm Hanging Station Clock & Lantern -->
+  <g transform="translate(190,260)">
+    <line x1="0" y1="-68" x2="0" y2="-28" stroke="#1e1526" stroke-width="5"/>
+    <circle cx="0" cy="0" r="36" fill="#fff4d6" stroke="#1e1526" stroke-width="7"/>
+    <line x1="0" y1="0" x2="0" y2="-18" stroke="#1e1526" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="14" y2="8" stroke="#1e1526" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(465,305)">
+    <circle cx="0" cy="0" r="95" fill="url(#lampGlow)"/>
+    <path d="M0 295 L0 26" stroke="#1f1526" stroke-width="10"/>
+    <rect x="-18" y="-12" width="36" height="40" rx="8" fill="#fff2bd" stroke="#1f1526" stroke-width="4"/>
+  </g>
+  <!-- Platform & Rails -->
+  <rect y="582" width="600" height="218" fill="#2b1b29"/>
+  <rect y="576" width="600" height="12" fill="#f5c97a" opacity="0.62"/>
+  <!-- Warm Glowing Train Windows Arriving -->
+  <g transform="translate(335,442)">
+    <rect x="0" y="0" width="265" height="134" rx="16" fill="#3a2138"/>
+    <rect x="22" y="26" width="64" height="54" rx="8" fill="#ffd98a"/>
+    <rect x="106" y="26" width="64" height="54" rx="8" fill="#ffd98a"/>
+    <rect x="190" y="26" width="64" height="54" rx="8" fill="#ffd98a"/>
+    <circle cx="14" cy="104" r="14" fill="#fff4bd"/>
+  </g>
+  <!-- Couple Silhouette Sharing Two Cups of Tea -->
+  <g fill="#170f1c">
+    <ellipse cx="164" cy="492" rx="15" ry="17"/><path d="M138 615 Q142 520 164 510 Q186 520 190 615 Z"/>
+    <ellipse cx="222" cy="498" rx="14" ry="16"/><path d="M198 615 Q202 526 222 516 Q242 526 248 615 Z"/>
+  </g>
+  <!-- Falling Maple Leaves -->
+  <g fill="#e86f4c">
+    <ellipse cx="110" cy="360" rx="12" ry="6" transform="rotate(-24 110 360)"/>
+    <ellipse cx="275" cy="390" rx="10" ry="5" transform="rotate(34 275 390)"/>
+    <ellipse cx="385" cy="215" rx="13" ry="6" transform="rotate(-18 385 215)"/>
+    <ellipse cx="520" cy="425" rx="11" ry="5" transform="rotate(14 520 425)"/>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.24" stroke-width="10"/>
+</svg>

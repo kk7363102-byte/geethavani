@@ -999,7 +999,7 @@
     }
     navigator.serviceWorker.register("./sw.js").then(() => {
       if (el.offlineStatusText) {
-        el.offlineStatusText.textContent = "✓ Offline Ready — All 18 storybooks & covers are cached for offline reading.";
+        el.offlineStatusText.textContent = "✓ Offline Ready — All 24 storybooks & covers are cached for offline reading.";
       }
     }).catch(() => {
       if (el.offlineStatusText) {

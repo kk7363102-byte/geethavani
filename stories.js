@@ -1446,5 +1446,419 @@ window.GEETHAVANI_STORIES = [
         ]
       }
     ]
+  },
+
+  /* --------------------------------------------------------------------------
+     19. ENGLISH (LOVE STORY) — Letters Between the Pages
+     -------------------------------------------------------------------------- */
+  {
+    id: "en-love-bookshop",
+    languageCode: "en",
+    speechLang: "en-US",
+    languageName: "English",
+    languageNative: "English",
+    fontClass: "font-latin",
+    title: "Letters Between the Pages",
+    englishTitle: "Letters Between the Pages",
+    author: "Geethavani Originals",
+    genre: "Love Story",
+    readingTime: "6 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-en-love-1.svg",
+    accentColor: "#C73E55",
+    synopsis: "Two strangers unknowingly trade handwritten poems inside the same secondhand novel on a quiet bookshop shelf—until a rainy Friday evening brings them face to face.",
+    endWord: "The End",
+    endWordEnglish: "The End",
+    moral: "Some love stories begin quietly, one honest sentence at a time.",
+    moralEnglish: "Some love stories begin quietly, one honest sentence at a time.",
+    pages: [
+      {
+        chapterTitle: "The Secondhand Shelf",
+        englishChapterTitle: "The Secondhand Shelf",
+        paragraphs: [
+          "Tucked between a tea stall and a cedar archway sat Old Finch’s Bookshop, where wooden floors sighed softly beneath dusty boots. Every Wednesday evening, Clara stopped by to read one chapter from a cloth-bound poetry volume she could never bring herself to buy.",
+          "One October afternoon, a folded cream note slipped onto her knee from between page forty-two and forty-three. In neat fountain ink it read: “To whoever loves rain on windowpanes—may this autumn treat your heart kindly.”"
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Ink and Rose Petals",
+        englishChapterTitle: "Ink and Rose Petals",
+        paragraphs: [
+          "Smiling quietly, Clara tucked a pressed pink petal beside her own reply: “Kindness received. Tell me, stranger—what song sounds like October to you?” She slid the book back onto the high shelf and stepped out into the mist.",
+          "By the following week, a third letter waited in the same spot, naming an old piano waltz and asking whether she preferred cinnamon tea or spiced coffee when the wind grew cold."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "The Rainy Friday",
+        englishChapterTitle: "The Rainy Friday",
+        paragraphs: [
+          "All autumn long their anonymous friendship bloomed in margins and envelopes. Neither asked for a name, afraid the spell might shatter. Yet on the first Friday of December, Clara arrived soaked from a sudden downpour and found someone holding the very same cloth-bound book beneath the brass reading lamp.",
+          "He glanced up, surprised, holding a tiny crimson wax seal between his fingers. “I only came to return the tea recommendation,” he laughed softly, “though I hoped I might meet the handwriting I’ve been smiling about all season.”"
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Chapter One Together",
+        englishChapterTitle: "Chapter One Together",
+        paragraphs: [
+          "“I’m Julian,” he said, pulling a second wooden chair close to the warm stove. “And I’m Clara,” she replied, feeling as though an old melody had finally found its missing lyric.",
+          "They stayed until Old Finch flipped the hanging bell twice to lock the door. Neither bought the poetry volume—because from that evening onward, they chose to write every new chapter together."
+        ],
+        translations: []
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     20. ENGLISH (LOVE STORY) — The Last Train from Maplewood
+     -------------------------------------------------------------------------- */
+  {
+    id: "en-love-station",
+    languageCode: "en",
+    speechLang: "en-US",
+    languageName: "English",
+    languageNative: "English",
+    fontClass: "font-latin",
+    title: "The Last Train from Maplewood",
+    englishTitle: "The Last Train from Maplewood",
+    author: "Geethavani Originals",
+    genre: "Love Story",
+    readingTime: "6 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-en-love-2.svg",
+    accentColor: "#D97B5D",
+    synopsis: "An architect and a florist share quiet twilight smiles on Platform 4 every autumn evening—until a delayed train gives them the courage to finally speak.",
+    endWord: "The End",
+    endWordEnglish: "The End",
+    moral: "Sometimes the best journeys begin the moment you miss a hurry and stay a little longer.",
+    moralEnglish: "Sometimes the best journeys begin the moment you miss a hurry and stay a little longer.",
+    pages: [
+      {
+        chapterTitle: "Platform Four at Dusk",
+        englishChapterTitle: "Platform Four at Dusk",
+        paragraphs: [
+          "Every weekday at six-fifteen, Platform Four at Maplewood Station glowed amber beneath vintage lanterns. Ethan arrived carrying rolled architectural blueprints, while Maya stepped onto the bricks balancing a wicker basket of leftover marigolds and white roses.",
+          "For three months they exchanged nothing more than quiet nods and gentle smiles as the commuter bell chimed overhead."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Delayed by Forty Minutes",
+        englishChapterTitle: "Delayed by Forty Minutes",
+        paragraphs: [
+          "One crisp evening, the wooden announcement board clicked over: “6:15 Local — Delayed 40 Minutes.” While impatient travelers sighed, Ethan walked to the corner kettle stall and returned holding two steaming paper cups of ginger tea.",
+          "He offered one to Maya with a shy grin. “I noticed you always shiver right before the wind turns off the maple ridge.” Maya laughed warmly, accepting the cup, and tucked a bright white rose gently through the ribbon of his blueprint tube."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Two Worlds on One Bench",
+        englishChapterTitle: "Two Worlds on One Bench",
+        paragraphs: [
+          "Minutes melted like warm butter. Ethan spoke about bridges he dreamed of building where pedestrians could actually stop to watch sunsets. Maya described the tiny glass conservatory she hoped to open one day near the harbor.",
+          "When the glowing headlights of the train finally rolled around the bend, both wished quietly for just ten more minutes."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Always on Time",
+        englishChapterTitle: "Always on Time",
+        paragraphs: [
+          "From that evening onward, they never stood on opposite ends of the platform again. Every Tuesday brought new sketches for Maya’s greenhouse; every Friday brought fresh blossoms tucked beside Ethan’s coffee thermos.",
+          "Years later, when the Maplewood Conservatory finally opened beside the bay, the first framed sketch hanging near the entrance was simply titled: “Delayed Forty Minutes — Right on Time.”"
+        ],
+        translations: []
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     21. ENGLISH (LOVE STORY) — Tides of Autumn
+     -------------------------------------------------------------------------- */
+  {
+    id: "en-love-lighthouse",
+    languageCode: "en",
+    speechLang: "en-US",
+    languageName: "English",
+    languageNative: "English",
+    fontClass: "font-latin",
+    title: "Tides of Autumn",
+    englishTitle: "Tides of Autumn",
+    author: "Geethavani Originals",
+    genre: "Love Story",
+    readingTime: "6 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-en-love-3.svg",
+    accentColor: "#C7434D",
+    synopsis: "Across a misty northern bay, a lighthouse keeper and a visiting watercolor painter exchange tiny notes tied in ribbon inside drifting glass bottles.",
+    endWord: "The End",
+    endWordEnglish: "The End",
+    moral: "True devotion stays steady like a beacon across every changing tide.",
+    moralEnglish: "True devotion stays steady like a beacon across every changing tide.",
+    pages: [
+      {
+        chapterTitle: "The Red-Striped Beacon",
+        englishChapterTitle: "The Red-Striped Beacon",
+        paragraphs: [
+          "High on Heron Point stood a slender red-and-white lighthouse tended by Noah, a quiet keeper who kept logbooks filled with wind directions and poetry about the sea. Every October, he noticed a solitary wooden easel appear on the distant sandy cove across the bay.",
+          "Through his brass telescope he could barely glimpse the crimson scarf of the painter capturing the shifting violet dusk."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Messages on the Evening Tide",
+        englishChapterTitle: "Messages on the Evening Tide",
+        paragraphs: [
+          "One golden evening, Noah tucked a rolled sketch of the cove inside a sea-glass bottle bound with red twine and released it gently when the tide turned inward. Three mornings later, a tiny watercolor painting of his glowing beacon washed back onto his rocky steps.",
+          "Written lightly beneath the waves were five simple words: “Thank you for guiding dusk.”"
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Where Shore Meets Lantern",
+        englishChapterTitle: "Where Shore Meets Lantern",
+        paragraphs: [
+          "All month long their bottles carried jokes, constellations, and quiet confessions across the water. Then on the final evening of October, when Noah rowed his wooden skiff toward the cove before the winter fog settled in, he found Elena waiting beside the tide line holding her canvas dry under her coat.",
+          "For the first time, there was no ocean left between their words—only the gentle lap of waves and two lanterns reflecting gold across the harbor."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Harbor of Two Hearts",
+        englishChapterTitle: "Harbor of Two Hearts",
+        paragraphs: [
+          "Elena never returned to the city again. Above the stone hearth inside the keeper’s cottage now hangs every sea-glass bottle tied in red ribbon, catching sunlight each afternoon like tiny lanterns.",
+          "And though the seasons turn from autumn storms to calm summer mornings, the beacon burns twice as bright for the two hearts that finally found shore."
+        ],
+        translations: []
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     22. KANNADA (LOVE STORY) — ಮಳೆಯಲ್ಲಿ ಅರಳಿದ ಪ್ರೀತಿ (Love That Bloomed in the Rain)
+     -------------------------------------------------------------------------- */
+  {
+    id: "kn-love-male",
+    languageCode: "kn",
+    speechLang: "kn-IN",
+    languageName: "Kannada",
+    languageNative: "ಕನ್ನಡ",
+    fontClass: "font-kn",
+    title: "ಮಳೆಯಲ್ಲಿ ಅರಳಿದ ಪ್ರೀತಿ",
+    englishTitle: "Love That Bloomed in the Rain",
+    author: "ಗೀತವಾಣಿ ಪ್ರೇಮಕಥಾ ಸಂಗ್ರಹ",
+    genre: "Love Story",
+    readingTime: "6 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-kn-love-1.svg",
+    accentColor: "#E09C28",
+    synopsis: "ಬೆಂಗಳೂರಿನ ಗುಲಾಬಿ ಹೂಗಳ ಬೀದಿಯಲ್ಲಿ ಧೋ ಎಂದು ಸುರಿದ ಮಳೆಯ ಸಂಜೆ, ಒಂದೇ ಹಳದಿ ಕೊಡೆಯ ಕೆಳಗೆ ಶುರುವಾದ ಆರ್ಯ ಮತ್ತು ಅನುಷಾಳ ಮಧುರ ಪ್ರೇಮಕಥೆ.",
+    endWord: "ಮುಕ್ತಾಯ",
+    endWordEnglish: "The End",
+    moral: "ಪ್ರೀತಿ ಎಂಬುದು ಆಡಂಬರದಲ್ಲಿಲ್ಲ; ಒಬ್ಬರ ಮೌನದಲ್ಲೂ ನೆರಳಾಗಿ ನಿಲ್ಲುವ ಕಾಳಜಿಯಲ್ಲಿದೆ.",
+    moralEnglish: "True love lives not in grand words, but in quietly offering shelter when the rain begins.",
+    pages: [
+      {
+        chapterTitle: "ಸಂಜೆಯ ಮಳೆಹನಿಗಳು",
+        englishChapterTitle: "Evening Raindrops",
+        paragraphs: [
+          "ವಸಂತಕಾಲದ ಬೆಂಗಳೂರಿನ ರಸ್ತೆಗಳಲ್ಲಿ ಗುಲಾಬಿ ಬಣ್ಣದ ಟ್ಯಾಬೆಬಿಯಾ ಹೂಗಳು ಮಳೆಹನಿಗಳ ಜೊತೆ ನೆಲಕ್ಕುರುಳುತ್ತಿದ್ದವು. ಆಫೀಸಿನಿಂದ ಹೊರಬಂದ ಅನುಷಾ ತನ್ನ ಬಳಿ ಕೊಡೆ ಇಲ್ಲದೆ ಬಸ್ ನಿಲ್ದಾಣದ ಮೂಲೆಯಲ್ಲಿ ನಿಂತು ಮಳೆಯನ್ನೇ ನೋಡುತ್ತಿದ್ದಳು.",
+          "ಅಷ್ಟರಲ್ಲಿ ಹಳದಿ ಬಣ್ಣದ ದೊಡ್ಡ ಕೊಡೆಯನ್ನು ಹಿಡಿದು ಬಂದ ಆರ್ಯ, ನಸುನಗುತ್ತಾ “ಮನೆಗೆ ಹೋಗೋ ದಾರಿ ಇದೇ ಆದರೆ, ಬೇಕಾದ್ರೆ ನನ್ನ ಕೊಡೆಯ ಕೆಳಗೆ ಬನ್ನಿ” ಎಂದನು."
+        ],
+        translations: [
+          "Across spring evenings in Bengaluru, pink tabebuia blossoms drifted softly down beside fresh raindrops. Stepping out of work without an umbrella, Anusha stood beneath the edge of a bus shelter quietly watching the shower.",
+          "Just then, Arya walked up holding a bright yellow umbrella and asked with a gentle smile, “If you're headed this way, would you like to share my umbrella?”"
+        ]
+      },
+      {
+        chapterTitle: "ಹಳದಿ ಕೊಡೆಯ ಕೆಳಗಿನ ನಗು",
+        englishChapterTitle: "Laughter Beneath the Yellow Umbrella",
+        paragraphs: [
+          "ಮೊದಲು ಸ್ವಲ್ಪ ಸಂಕೋಚಪಟ್ಟ ಅನುಷಾ, ಆರ್ಯನ ಮುಗ್ಧ ನಗುವನ್ನು ನೋಡಿ ಒಪ್ಪಿಕೊಂಡಳು. ಒದ್ದೆಯಾದ ಕಲ್ಲುಹಾಸಿನ ಮೇಲೆ ಹೆಜ್ಜೆ ಹಾಕುತ್ತಾ ಅವರಿಬ್ಬರೂ ತಮ್ಮಿಷ್ಟದ ಹಾಡುಗಳು, ಹಳೆಯ ಪುಸ್ತಕಗಳು ಮತ್ತು ಮಳೆಗಾಲದ ಬಿಸಿ ಬಜ್ಜಿಯ ಕಥೆಗಳನ್ನು ಹಂಚಿಕೊಂಡರು.",
+          "ರಸ್ತೆಯ ಬದಿಯ ಹಳದಿ ದೀಪಗಳ ಬೆಳಕು ನೀರಿನ ಮೇಲೆ ಪ್ರತಿಫಲಿಸುತ್ತಿದ್ದಾಗ, ಆ ಐದು ನಿಮಿಷದ ನಡಿಗೆ ಜೀವನದ ಅತ್ಯಂತ ಸುಂದರ ಕ್ಷಣವಾಗಿ ಮಾರ್ಪಟ್ಟಿತು."
+        ],
+        translations: [
+          "Slightly hesitant at first, Anusha warmed instantly to Arya's gentle kindness. Walking slowly along the glistening pavement, they traded stories about favorite songs, childhood books, and warm monsoon snacks.",
+          "Golden streetlights shimmered across the puddles, turning a five-minute walk into the loveliest memory of the evening."
+        ]
+      },
+      {
+        chapterTitle: "ಮತ್ತೆ ಭೇಟಿಯಾದ ಮಳೆ",
+        englishChapterTitle: "When the Rain Returned",
+        paragraphs: [
+          "ಮನೆ ತಲುಪಿದಾಗ ಆರ್ಯ ತನ್ನ ಹಳದಿ ಕೊಡೆಯನ್ನೇ ಅನುಷಾಳ ಕೈಗಿತ್ತು, “ಮತ್ತೆ ಮಳೆ ಬಂದಾಗ ನನ್ನನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ, ಮುಂದಿನ ಶುಕ್ರವಾರ ಅದೇ ಬಸ್ ನಿಲ್ದಾಣದಲ್ಲಿ ಸಿಗೋಣ” ಎಂದು ಹೇಳಿ ಹೊರಟುಹೋದನು.",
+          "ಶುಕ್ರವಾರ ಸಂಜೆ ಆಕಾಶ ಮತ್ತೆ ಮೋಡಕವಿಯಿತು. ಆರ್ಯ ನಿಲ್ದಾಣಕ್ಕೆ ಬಂದಾಗ, ಅನುಷಾ ಆ ಹಳದಿ ಕೊಡೆಯ ಕೆಳಗೆ ಎರಡು ಕಪ್ಪು ಬಿಸಿ ಬಾದಾಮಿ ಹಾಲು ಹಿಡಿದು ಅವನ ದಾರಿಯನ್ನೇ ಕಾಯುತ್ತಿದ್ದಳು."
+        ],
+        translations: [
+          "At her gate, Arya kindly placed the yellow umbrella into her hands and smiled, “Keep it for the next shower—let’s meet at the same bus stop on Friday.”",
+          "When Friday skies gathered soft rainclouds again, Arya arrived to find Anusha waiting beneath that very yellow umbrella holding two warm cups of almond milk."
+        ]
+      },
+      {
+        chapterTitle: "ಶಾಶ್ವತ ವಸಂತ",
+        englishChapterTitle: "An Eternal Spring",
+        paragraphs: [
+          "ಆ ದಿನದಿಂದ ಆರ್ಯ ಮತ್ತು ಅನುಷಾ ಪ್ರತಿ ಮಳೆಗಾಲವನ್ನೂ ಒಟ್ಟಿಗೆ ಸ್ವಾಗತಿಸಿದರು. ಆ ಹಳದಿ ಕೊಡೆ ಈಗ ಅವರ ಮನೆಯ ಬಾಗಿಲಲ್ಲಿ ಅತ್ಯಂತ ಅಮೂಲ್ಯ ನೆನಪಾಗಿ ನಿಂತಿದೆ.",
+          "ಒಮ್ಮೊಮ್ಮೆ ಬಿಸಿಲಿದ್ದರೂ ಆರ್ಯ ನಗುತ್ತಾ ಹೇಳುತ್ತಾನೆ, “ನಿನ್ನ ಜೊತೆಗಿದ್ದರೆ ನನ್ನ ಮನಸ್ಸಲ್ಲಿ ಯಾವಾಗಲೂ ಮಳೆಗಾಲದ ತಂಪಾದ ಪ್ರೀತಿ ಹಸಿರಾಗಿರುತ್ತದೆ!”"
+        ],
+        translations: [
+          "From that Friday forward, Arya and Anusha welcomed every monsoon side by side. Today that bright yellow umbrella rests lovingly beside their front door as their dearest keepsake.",
+          "Even on sunny afternoons, Arya still laughs and whispers, “Beside you, my heart always feels the gentle coolness of monsoon love.”"
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     23. KANNADA (LOVE STORY) — ಕಾಫಿ ಕಪ್ಪಿನ ಕವಿತೆ (A Poem in a Cup of Coffee)
+     -------------------------------------------------------------------------- */
+  {
+    id: "kn-love-koffee",
+    languageCode: "kn",
+    speechLang: "kn-IN",
+    languageName: "Kannada",
+    languageNative: "ಕನ್ನಡ",
+    fontClass: "font-kn",
+    title: "ಕಾಫಿ ಕಪ್ಪಿನ ಕವಿತೆ",
+    englishTitle: "A Poem in a Cup of Coffee",
+    author: "ಗೀತವಾಣಿ ಪ್ರೇಮಕಥಾ ಸಂಗ್ರಹ",
+    genre: "Love Story",
+    readingTime: "6 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-kn-love-2.svg",
+    accentColor: "#78422B",
+    synopsis: "ಚಿಕ್ಕಮಗಳೂರಿನ ಹಸಿರು ಬೆಟ್ಟಗಳ ನಡುವಿನ ಪುಟ್ಟ ಫಿಲ್ಟರ್ ಕಾಫಿ ಅಂಗಡಿಯಲ್ಲಿ, ಒಂದೇ ಕವಿತೆಯ ಚೀಟಿಯಿಂದ ಬೆಸೆದ ಕಾರ್ತಿಕ್ ಮತ್ತು ದಿವ್ಯಾಳ ಪ್ರೇಮಕಥೆ.",
+    endWord: "ಮುಕ್ತಾಯ",
+    endWordEnglish: "The End",
+    moral: "ಹೃದಯದಿಂದ ಬರೆದ ಎರಡು ಸಾಲುಗಳಿಗೂ ಇಡೀ ಬದುಕನ್ನೇ ಬದಲಿಸುವ ಶಕ್ತಿ ಇರುತ್ತದೆ.",
+    moralEnglish: "Even two lines written from the heart hold the power to transform a lifetime.",
+    pages: [
+      {
+        chapterTitle: "ಮಲೆನಾಡಿನ ಮುಂಜಾನೆ",
+        englishChapterTitle: "Dawn in the Hills",
+        paragraphs: [
+          "ಚಿಕ್ಕಮಗಳೂರಿನ ಮಂಜು ತುಂಬಿದ ಕಾಫಿ ತೋಟದ ಅಂಚಿನಲ್ಲಿ “ಸುವಾಸನೆ” ಎಂಬ ಪುಟ್ಟ ಕಾಫಿ ಅಂಗಡಿ ಇತ್ತು. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಎಂಟು ಗಂಟೆಗೆ ಕವಿಮನಸ್ಸಿನ ಕಾರ್ತಿಕ್ ಅಲ್ಲಿಗೆ ಬಂದು ಮರದ ಮೇಜಿನ ಮೇಲೆ ಕುಳಿತು ಫಿಲ್ಟರ್ ಕಾಫಿ ಸವಿಯುತ್ತಾ ಕವಿತೆ ಬರೆಯುತ್ತಿದ್ದನು.",
+          "ಅದೇ ಸಮಯಕ್ಕೆ ಕಿಟಕಿಯ ಪಕ್ಕ ಕುಳಿತು ಚಿತ್ರ ಬಿಡಿಸುತ್ತಿದ್ದ ದಿವ್ಯಾ, ಕಾರ್ತಿಕ್ ಬರೆಯುವಾಗ ಅವನ ಮುಖದಲ್ಲಿ ಮೂಡುವ ಶಾಂತ ನಗುವನ್ನು ಮೌನವಾಗಿ ಗಮನಿಸುತ್ತಿದ್ದಳು."
+        ],
+        translations: [
+          "Beside the misty coffee estates of Chikmagalur sat a cozy wooden café named Suvasane. Every morning at eight, poetic Karthik settled by the window with steaming filter coffee to write gentle verses.",
+          "Across the room, sketching the emerald hills, Divya quietly admired the calm smile that lit his face whenever he wrote."
+        ]
+      },
+      {
+        chapterTitle: "ದಾವರ-ಲೋಟದ ಕೆಳಗಿನ ಚೀಟಿ",
+        englishChapterTitle: "A Note Beneath the Cup",
+        paragraphs: [
+          "ಒಂದು ದಿನ ಕಾರ್ತಿಕ್ ತಾನು ಬರೆದ ಕಾಗದದ ಚೀಟಿಯನ್ನು ದಿವ್ಯಾಳ ಮೇಜಿನ ಮೇಲಿನ ಕಾಫಿ ದಾವರದ ಕೆಳಗೆ ಮೆಲ್ಲನೆ ಇಟ್ಟು ಹೊರಟುಹೋದನು. ಅದರಲ್ಲಿ ಬರೆದಿತ್ತು: “ಈ ಮಂಜಿನ ಬೆಟ್ಟಗಳಿಗಿಂತಲೂ ನಿಮ್ಮ ಕಣ್ಣುಗಳ ಶಾಂತಿ ಇನ್ನೂ ಸುಂದರವಾಗಿದೆ.”",
+          "ಆ ಸಾಲುಗಳನ್ನು ಓದಿದ ದಿವ್ಯಾಳ ಕೆನ್ನೆಗಳು ನಸುಗೆಂಪಾದವು. ಮರುದಿನ ಅವಳು ತನ್ನ ಚಿತ್ರಕಲೆಯ ಹಾಳೆಯಲ್ಲಿ ಹೃದಯಾಕಾರದ ಆವಿಯುಳ್ಳ ಎರಡು ಕಾಫಿ ಲೋಟಗಳನ್ನು ಬಿಡಿಸಿ ಕಾರ್ತಿಕ್‌ಗಾಗಿ ಮೇಜಿನ ಮೇಲೆ ಇಟ್ಟಳು."
+        ],
+        translations: [
+          "One crisp morning, Karthik gently tucked a folded slip beneath Divya’s filter coffee cup before leaving. It read: “Even calmer than these misty hills is the peace inside your smile.”",
+          "Reading those tender words brought a soft blush to Divya’s cheeks. The very next morning she left a sketch of two steaming cups whose curling wisps shaped a heart."
+        ]
+      },
+      {
+        chapterTitle: "ಬೆಟ್ಟಗಳ ನಡುವಿನ ಮಾತು",
+        englishChapterTitle: "Conversations Among the Hills",
+        paragraphs: [
+          "ಆ ದಿನದಿಂದ ಅವರಿಬ್ಬರ ಮೌನ ಮಾತುಕತೆಗಳಾಗಿ, ಮಾತುಕತೆಗಳು ಆತ್ಮೀಯ ಪ್ರೀತಿಯಾಗಿ ಬೆಳೆದವು. ಸಂಜೆ ಹೊತ್ತು ತೋಟದ ದಾರಿಯಲ್ಲಿ ನಡೆಯುತ್ತಾ, ಮಲ್ಲಿಗೆ ಹೂವಿನ ಕಂಪು ಮತ್ತು ತಂಪಾದ ಗಾಳಿಯ ನಡುವೆ ಅವರು ತಮ್ಮ ಕನಸುಗಳನ್ನು ಹಂಚಿಕೊಂಡರು.",
+          "“ನನ್ನ ಪ್ರತಿಯೊಂದು ಕವಿತೆಗೂ ಈಗ ನಿಮ್ಮದೇ ಹೆಸರು” ಎಂದು ಕಾರ್ತಿಕ್ ಹೇಳಿದಾಗ, ದಿವ್ಯಾ ನಗುತ್ತಾ ಅವನ ಕೈಯನ್ನು ಮೃದುವಾಗಿ ಹಿಡಿದಳು."
+        ],
+        translations: [
+          "From that day on, silent glances blossomed into warm conversations, and conversations deepened into gentle love. Strolling along estate paths scented with wild jasmine, they dreamed aloud about the years ahead.",
+          "“Every poem I write now carries your name,” Karthik whispered softly, and Divya smiled warmly as she held his hand."
+        ]
+      },
+      {
+        chapterTitle: "ಎಂದೆಂದಿಗೂ ಬಿಸಿ ಕಾಫಿಯಂತೆ",
+        englishChapterTitle: "Warm Like Morning Coffee",
+        paragraphs: [
+          "ಒಂದು ವರ್ಷದ ನಂತರ, ಅದೇ ಚಿಕ್ಕಮಗಳೂರಿನ ಬೆಟ್ಟಗಳಲ್ಲಿ ಅವರಿಬ್ಬರೂ ಜೀವನದ ಹೊಸ ಪಯಣ ಆರಂಭಿಸಿದರು.",
+          "ಇಂದಿಗೂ ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಕಾರ್ತಿಕ್ ಎರಡು ಲೋಟ ಬಿಸಿ ಫಿಲ್ಟರ್ ಕಾಫಿ ತಂದಿಟ್ಟಾಗ, ದಿವ್ಯಾಳ ಚಿತ್ರಕಲೆಯ ನೋಟ್‌ಬುಕ್‌ನಲ್ಲಿ ಹೊಸದೊಂದು ಪ್ರೀತಿಯ ಕವಿತೆ ನಗುನಗುತ್ತಾ ಕಾಯುತ್ತಿರುತ್ತದೆ."
+        ],
+        translations: [
+          "A year later, surrounded by the very green hills where they had met, they began their lifelong journey together.",
+          "Even today, every morning when Karthik brings two steaming cups of filter coffee, a brand-new line of poetry waits smiling beside Divya’s sketchbook."
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     24. KANNADA (LOVE STORY) — ಬೆಳದಿಂಗಳ ದಡದಲ್ಲಿ (On the Shore of Moonlight)
+     -------------------------------------------------------------------------- */
+  {
+    id: "kn-love-chandira",
+    languageCode: "kn",
+    speechLang: "kn-IN",
+    languageName: "Kannada",
+    languageNative: "ಕನ್ನಡ",
+    fontClass: "font-kn",
+    title: "ಬೆಳದಿಂಗಳ ದಡದಲ್ಲಿ",
+    englishTitle: "On the Shore of Moonlight",
+    author: "ಗೀತವಾಣಿ ಪ್ರೇಮಕಥಾ ಸಂಗ್ರಹ",
+    genre: "Love Story",
+    readingTime: "6 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-kn-love-3.svg",
+    accentColor: "#E6B84C",
+    synopsis: "ಕರಾವಳಿಯ ಶಾಂತ ಹುಣ್ಣಿಮೆಯ ಸಮುದ್ರ ತೀರದಲ್ಲಿ, ಮಲ್ಲಿಗೆ ಹೂವು ಮತ್ತು ಬಣ್ಣದ ಬಳೆಗಳ ಜೊತೆ ಅರಳಿದ ಪ್ರಣವ್ ಮತ್ತು ಸಿಂಧುಳ ಅಮರ ಪ್ರೇಮಕಥೆ.",
+    endWord: "ಮುಕ್ತಾಯ",
+    endWordEnglish: "The End",
+    moral: "ನಿಜವಾದ ಪ್ರೀತಿ ಸಮುದ್ರದ ಅಲೆಗಳಂತೆ—ದೂರ ಸರಿದಂತೆ ಕಂಡರೂ ಪ್ರತಿಬಾರಿಯೂ ದಡಕ್ಕೆ ಮರಳಿ ಬರುತ್ತದೆ.",
+    moralEnglish: "True love is like the ocean tide—even when it drifts softly away, it always returns home to shore.",
+    pages: [
+      {
+        chapterTitle: "ಹುಣ್ಣಿಮೆಯ ಸಮುದ್ರ",
+        englishChapterTitle: "The Full-Moon Sea",
+        paragraphs: [
+          "ಉಡುಪಿಯ ಸಮೀಪದ ಶಾಂತ ಕಡಲತೀರದಲ್ಲಿ ಹುಣ್ಣಿಮೆಯ ಬೆಳದಿಂಗಳು ಬೆಳ್ಳಿಯ ಹಾಸಿನಂತೆ ನೀರಿನ ಮೇಲೆ ಮಿನುಗುತ್ತಿತ್ತು. ತೆಂಗಿನ ಮರಗಳು ಗಾಳಿಗೆ ಮೃದುವಾಗಿ ತೂಗುತ್ತಾ ಕಡಲ ಹಾಡಿಗೆ ತಾಳ ಹಾಕುತ್ತಿದ್ದವು.",
+          "ಆ ಸಂಜೆ ಉತ್ಸವದ ಜಾತ್ರೆಯಿಂದ ಮರಳುತ್ತಿದ್ದ ಸಿಂಧುಳ ಕೈಯಿಂದ ಮಲ್ಲಿಗೆ ಹೂವಿನ ಮಾಲೆ ಮತ್ತು ಎರಡು ಬಣ್ಣದ ಗಾಜಿನ ಬಳೆಗಳು ಮರಳಿನ ಮೇಲೆ ಜಾರಿ ಬಿದ್ದವು."
+        ],
+        translations: [
+          "Along a quiet coastal beach near Udupi, full-moon silver shimmered across gentle Arabian Sea waves while swaying coconut palms kept soft rhythm with the breeze.",
+          "Walking home from the village festival, Sindhu accidentally dropped a fresh jasmine garland and two delicate glass bangles onto the pale sand."
+        ]
+      },
+      {
+        chapterTitle: "ಬಳೆಯಲ್ಲಿನ ಸಿಹಿ ನೆನಪು",
+        englishChapterTitle: "Sweet Keepsake on the Sand",
+        paragraphs: [
+          "ಅದನ್ನು ಎತ್ತಿಹಿಡಿದ ಪ್ರಣವ್, ಬೆಳದಿಂಗಳ ಬೆಳಕಿನಲ್ಲಿ “ಇವು ನಿಮ್ಮವೇ ಅಲ್ವಾ?” ಎಂದು ಕೇಳಿದಾಗ, ಅವರಿಬ್ಬರ ಕಣ್ಣುಗಳೂ ಮೊದಲ ಬಾರಿ ಭೇಟಿಯಾದವು.",
+          "ಸಿಂಧು ನಸುನಗುತ್ತಾ ಬಳೆಗಳನ್ನು ಪಡೆದುಕೊಂಡಳು. “ಧನ್ಯವಾದಗಳು, ಇವು ನನ್ನ ಅಜ್ಜಿ ಕೊಟ್ಟ ಪ್ರೀತಿಯ ನೆನಪು” ಎಂದಳು. ಆ ಕ್ಷಣವೇ ಅವರಿಬ್ಬರ ನಡುವೆ ಒಂದು ಮಧುರ ಬಂಧ ಹುಟ್ಟಿತು."
+        ],
+        translations: [
+          "Picking them up gently in the moonlight, Pranav asked softly, “Are these yours?”—and for the very first time, their eyes met.",
+          "Smiling warmly, Sindhu thanked him, “Yes—they are a dear keepsake from my grandmother.” In that quiet instant, a tender bond began."
+        ]
+      },
+      {
+        chapterTitle: "ಅಲೆಗಳ ಮೇಲೆ ಪ್ರತಿಜ್ಞೆ",
+        englishChapterTitle: "A Promise by the Waves",
+        paragraphs: [
+          "ಆ ಹುಣ್ಣಿಮೆಯ ನಂತರ ಪ್ರತಿ ತಿಂಗಳೂ ಅವರು ಅದೇ ಬೆಳದಿಂಗಳ ದಡದಲ್ಲಿ ಭೇಟಿಯಾಗಿ ತಮ್ಮ ಭವಿಷ್ಯದ ಕನಸುಗಳನ್ನು ಹಂಚಿಕೊಂಡರು. ಪ್ರಣವ್ ಸಿಂಧುಳಿಗೆ ಉಡುಪಿ ಮಲ್ಲಿಗೆಯ ಹೂಗಳನ್ನು ತಂದು ಕೊಡುತ್ತಿದ್ದನು.",
+          "“ಕಡಲು ಎಷ್ಟೇ ವಿಶಾಲವಾಗಿದ್ದರೂ, ಅಲೆಗಳು ಕೊನೆಗೂ ಈ ದಡಕ್ಕೆ ಮರಳುವಂತೆ, ನನ್ನ ಹೃದಯವೂ ಎಂದಿಗೂ ನಿನ್ನ ಬಳಿಯೇ ಇರುತ್ತದೆ” ಎಂದು ಪ್ರಣವ್ ಪ್ರೀತಿಯಿಂದ ಮಾತು ಕೊಟ್ಟನು."
+        ],
+        translations: [
+          "Every full moon afterward, they met along the same glowing shoreline to share hopes and laughter, with Pranav always bringing fresh jasmine buds for Sindhu.",
+          "“No matter how vast the sea,” Pranav promised tenderly, “every wave returns to this shore—just as my heart will always return to you.”"
+        ]
+      },
+      {
+        chapterTitle: "ಬೆಳದಿಂಗಳ ಬದುಕು",
+        englishChapterTitle: "A Moonlit Life Together",
+        paragraphs: [
+          "ಇಂದು ಪ್ರಣವ್ ಮತ್ತು ಸಿಂಧು ತಮ್ಮ ಪುಟ್ಟ ಮನೆಯ ಕಿಟಕಿಯಿಂದ ಅದೇ ಸಮುದ್ರದ ಅಲೆಗಳನ್ನು ನೋಡುತ್ತಾ ಸಂತೋಷದಿಂದ ಬದುಕುತ್ತಿದ್ದಾರೆ.",
+          "ಮಲ್ಲಿಗೆಯ ಕಂಪು, ಗಾಜಿನ ಬಳೆಯ ಝೇಂಕಾರ ಮತ್ತು ಹುಣ್ಣಿಮೆಯ ಬೆಳದಿಂಗಳು ಅವರಿಬ್ಬರ ಪ್ರೀತಿಯ ಕಥೆಯನ್ನು ಇಂದಿಗೂ ಸಿಹಿಯಾಗಿ ಹಾಡುತ್ತಿವೆ."
+        ],
+        translations: [
+          "Today Pranav and Sindhu live happily together in a cozy cottage overlooking those very sparkling waves.",
+          "The fragrance of fresh jasmine, the chime of glass bangles, and the glow of full-moon tides still whisper their timeless love story."
+        ]
+      }
+    ]
   }
 ];

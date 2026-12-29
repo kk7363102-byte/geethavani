@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#293d35"/>
+      <stop offset="46%" stop-color="#5b7d64"/>
+      <stop offset="82%" stop-color="#e3b688"/>
+      <stop offset="100%" stop-color="#78422b"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="50%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#fff0c4" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#e69e60" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#5b7d64" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#sky)"/>
+  <circle cx="300" cy="495" r="240" fill="url(#warm)"/>
+  <!-- Chikmagalur Misty Coffee Hills -->
+  <path d="M0 390 Q160 310 310 385 T600 345 L600 580 L0 580 Z" fill="#3a614e" opacity="0.9"/>
+  <path d="M0 460 Q180 390 360 455 T600 422 L600 620 L0 620 Z" fill="#264738"/>
+  <!-- Wooden Cafe Window Table -->
+  <rect y="582" width="600" height="218" fill="#4f291a"/>
+  <rect y="582" width="600" height="14" fill="#824c30"/>
+  <!-- Rising Steam Forming a Heart Between Two Filter Coffee Cups -->
+  <g fill="none" stroke="#fff6e0" stroke-linecap="round" opacity="0.82">
+    <path d="M212 520 Q206 430 250 382 Q284 344 300 374" stroke-width="5"/>
+    <path d="M388 520 Q394 430 350 382 Q316 344 300 374" stroke-width="5"/>
+    <path d="M300 374 C290 315 215 292 222 232 C228 186 286 196 300 232 C314 196 372 186 378 232 C385 292 310 315 300 374 Z" stroke-width="4.5" fill="#fff6e0" fill-opacity="0.18"/>
+  </g>
+  <!-- Left Steel Filter Coffee Davara-Tumbler -->
+  <g transform="translate(212,568)">
+    <ellipse cx="0" cy="40" rx="52" ry="12" fill="#26120b" opacity="0.45"/>
+    <path d="M-38 14 L38 14 L28 40 L-28 40 Z" fill="#d9dfe6"/>
+    <ellipse cx="0" cy="14" rx="38" ry="8" fill="#f0f4f7"/>
+    <rect x="-26" y="-48" width="52" height="62" rx="6" fill="#cdd6de"/>
+    <ellipse cx="0" cy="-48" rx="26" ry="7" fill="#5e321a"/>
+    <ellipse cx="0" cy="-48" rx="20" ry="4.5" fill="#824926"/>
+  </g>
+  <!-- Right Steel Filter Coffee Davara-Tumbler -->
+  <g transform="translate(388,568)">
+    <ellipse cx="0" cy="40" rx="52" ry="12" fill="#26120b" opacity="0.45"/>
+    <path d="M-38 14 L38 14 L28 40 L-28 40 Z" fill="#d9dfe6"/>
+    <ellipse cx="0" cy="14" rx="38" ry="8" fill="#f0f4f7"/>
+    <rect x="-26" y="-48" width="52" height="62" rx="6" fill="#cdd6de"/>
+    <ellipse cx="0" cy="-48" rx="26" ry="7" fill="#5e321a"/>
+    <ellipse cx="0" cy="-48" rx="20" ry="4.5" fill="#824926"/>
+  </g>
+  <!-- Tiny handwritten note & jasmine sprig between cups -->
+  <g transform="translate(300,636) rotate(-6)">
+    <rect x="-44" y="-22" width="88" height="44" rx="5" fill="#fff6e0"/>
+    <line x1="-28" y1="-6" x2="28" y2="-6" stroke="#8a5a3a" stroke-width="2" opacity="0.55"/>
+    <line x1="-28" y1="8" x2="18" y2="8" stroke="#8a5a3a" stroke-width="2" opacity="0.55"/>
+  </g>
+  <!-- Fresh white jasmine dots -->
+  <g fill="#fffdf5">
+    <circle cx="122" cy="634" r="9"/><circle cx="142" cy="642" r="8"/><circle cx="472" cy="638" r="9"/>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.24" stroke-width="10"/>
+</svg>

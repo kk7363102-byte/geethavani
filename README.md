@@ -4,12 +4,12 @@ A multi-language illustrated storybook reader web app (PWA) featuring stories ac
 
 Every storybook concludes with the dedication plaque: **Designed and Developed by Koushik Shetty**.
 
-## Included Languages (18 Storybooks)
+## Included Languages (24 Storybooks)
 
 | Language | Script | Storybooks |
 | --- | --- | --- |
-| English | English | *The Lantern Maker's Song*, *The Boy Who Grew a Violin* |
-| Kannada | ಕನ್ನಡ | *ನಕ್ಷತ್ರಗಳ ದಾರಿ* (*The Path of Stars*), *ಮಳೆಬಿಲ್ಲು ಮತ್ತು ಕಾಗದದ ಹಡಗು* (*The Rainbow and the Paper Boat*) |
+| English | English | *The Lantern Maker's Song*, *The Boy Who Grew a Violin*, *Letters Between the Pages* (Love Story), *The Last Train from Maplewood* (Love Story), *Tides of Autumn* (Love Story) |
+| Kannada | ಕನ್ನಡ | *ನಕ್ಷತ್ರಗಳ ದಾರಿ*, *ಮಳೆಬಿಲ್ಲು ಮತ್ತು ಕಾಗದದ ಹಡಗು*, *ಮಳೆಯಲ್ಲಿ ಅರಳಿದ ಪ್ರೀತಿ* (Love Story), *ಕಾಫಿ ಕಪ್ಪಿನ ಕವಿತೆ* (Love Story), *ಬೆಳದಿಂಗಳ ದಡದಲ್ಲಿ* (Love Story) |
 | Hindi | हिन्दी | *चाँद और नन्ही नाव* (*The Moon and the Little Boat*), *बोलने वाला नीम का पेड़* (*The Whispering Neem Tree*) |
 | Telugu | తెలుగు | *వేణువు రహస్యం* (*The Secret of the Flute*), *నక్షత్రాల తోట* (*The Garden of Stars*) |
 | Tamil | தமிழ் | *மழைத் துளியின் பயணம்* (*Journey of a Raindrop*), *காலையின் முதல் பறவை* (*The First Bird of Morning*) |

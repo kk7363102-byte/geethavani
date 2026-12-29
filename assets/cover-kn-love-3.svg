@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b112e"/>
+      <stop offset="48%" stop-color="#1b2c5c"/>
+      <stop offset="100%" stop-color="#2e4b75"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f4c73"/>
+      <stop offset="52%" stop-color="#123454"/>
+      <stop offset="100%" stop-color="#091a2e"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.98"/>
+      <stop offset="42%" stop-color="#ffe5a3" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1b2c5c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="460" fill="url(#sky)"/>
+  <!-- Stars -->
+  <g fill="#fff8dc">
+    <circle cx="72" cy="92" r="2.2"/><circle cx="144" cy="142" r="1.6"/><circle cx="235" cy="70" r="2.4"/>
+    <circle cx="385" cy="84" r="1.9"/><circle cx="468" cy="138" r="2.2"/><circle cx="536" cy="78" r="1.8"/>
+    <circle cx="110" cy="240" r="1.5"/><circle cx="496" cy="260" r="2"/>
+  </g>
+  <!-- Luminous Full Moon -->
+  <circle cx="300" cy="222" r="145" fill="url(#moon)"/>
+  <circle cx="300" cy="222" r="56" fill="#fff7db"/>
+  <!-- Sea -->
+  <rect y="452" width="600" height="348" fill="url(#sea)"/>
+  <!-- Moonlit Silver Path on Waves -->
+  <g fill="#fff2c9" opacity="0.52">
+    <rect x="242" y="472" width="116" height="5" rx="3"/>
+    <rect x="216" y="494" width="168" height="6" rx="3"/>
+    <rect x="246" y="520" width="108" height="5" rx="3"/>
+    <rect x="208" y="550" width="184" height="5" rx="3"/>
+    <rect x="236" y="582" width="128" height="5" rx="3"/>
+  </g>
+  <!-- Sandy Beach Curve -->
+  <path d="M0 632 Q180 598 350 636 T600 618 L600 800 L0 800 Z" fill="#172438"/>
+  <path d="M0 632 Q180 598 350 636 T600 618" fill="none" stroke="#c8ecff" stroke-opacity="0.48" stroke-width="5"/>
+  <!-- Swaying Palms Left & Right -->
+  <g fill="#070e1c">
+    <path d="M40 700 C46 530 78 360 124 236 L136 242 C96 368 68 532 62 700 Z"/>
+    <path d="M128 238 Q62 186 10 212 Q68 218 122 246 Z"/>
+    <path d="M128 238 Q122 152 78 122 Q108 176 122 240 Z"/>
+    <path d="M128 238 Q186 172 248 188 Q192 204 134 244 Z"/>
+
+    <path d="M564 720 C548 560 518 400 474 282 L462 288 C504 406 530 562 544 720 Z"/>
+    <path d="M468 286 Q418 236 366 262 Q418 268 464 294 Z"/>
+    <path d="M468 286 Q478 210 520 184 Q492 232 472 286 Z"/>
+    <path d="M468 286 Q532 242 586 258 Q534 270 474 294 Z"/>
+  </g>
+  <!-- Pair of Glass Bangles & Jasmine Buds Resting in Moonlight on Shore -->
+  <g transform="translate(300,692)">
+    <circle cx="-26" cy="0" r="32" fill="none" stroke="#ff7fa0" stroke-width="8"/>
+    <circle cx="24" cy="4" r="32" fill="none" stroke="#ffcf6b" stroke-width="8"/>
+    <g fill="#fffdf5">
+      <circle cx="0" cy="-24" r="10"/><circle cx="-18" cy="24" r="9"/><circle cx="26" cy="-24" r="9"/>
+      <circle cx="48" cy="26" r="8"/><circle cx="-54" cy="-6" r="8"/>
+    </g>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.24" stroke-width="10"/>
+</svg>
