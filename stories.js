@@ -783,5 +783,668 @@ window.GEETHAVANI_STORIES = [
         ]
       }
     ]
+  },
+
+  /* --------------------------------------------------------------------------
+     10. ENGLISH — The Boy Who Grew a Violin
+     -------------------------------------------------------------------------- */
+  {
+    id: "en-violin-tree",
+    languageCode: "en",
+    speechLang: "en-US",
+    languageName: "English",
+    languageNative: "English",
+    fontClass: "font-latin",
+    title: "The Boy Who Grew a Violin",
+    englishTitle: "The Boy Who Grew a Violin",
+    author: "Geethavani Originals",
+    genre: "Musical Fantasy",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-en-2.svg",
+    accentColor: "#D4883E",
+    synopsis: "After planting a cracked silver string inside a hilltop orchard, a curious boy tends a mysterious maple sapling whose branches bloom with golden music.",
+    endWord: "The End",
+    endWordEnglish: "The End",
+    moral: "Patience turns even broken pieces into something capable of singing.",
+    moralEnglish: "Patience turns even broken pieces into something capable of singing.",
+    pages: [
+      {
+        chapterTitle: "The Broken String",
+        englishChapterTitle: "The Broken String",
+        paragraphs: [
+          "At the edge of Clover Ridge lived Daniel, who loved the evening concerts echoing from the village hall even though he could never afford an instrument of his own. One rainy Tuesday, the old violinist handed him a snapped silver string coiled like a tiny snail.",
+          "“Never throw away something that once knew how to sing,” the elder chuckled. Daniel carried it carefully home in his coat pocket and buried it beneath warm rain-softened soil behind his garden wall."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "A Singing Sprout",
+        englishChapterTitle: "A Singing Sprout",
+        paragraphs: [
+          "By the third spring, a slender amber-barked sapling stood where Daniel had tucked the string. Whenever breezes brushed its leaves, the tree answered not with ordinary rustling, but with soft chords warm as afternoon tea.",
+          "Daniel watered it each sunrise, hummed new melodies while pulling weeds, and told the young trunk stories about the friends who lived down the hill."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "The Harvest of Sound",
+        englishChapterTitle: "The Harvest of Sound",
+        paragraphs: [
+          "Five summers later, its highest branch curved smoothly into the unmistakable shape of a glowing honey-wood violin. Golden leaves curled around the neck like delicate ribbons, waiting quietly for dawn.",
+          "Daniel lifted the living instrument down with trembling hands and whispered thank you to the roots that had carried his patience through frost and storm."
+        ],
+        translations: []
+      },
+      {
+        chapterTitle: "Concert on the Hill",
+        englishChapterTitle: "Concert on the Hill",
+        paragraphs: [
+          "That autumn twilight, Daniel drew a willow twig lightly across the gleaming strings. The very first note floated past the hedgerows, waking lanterns along the cobbles and drawing the whole town up the winding path.",
+          "Neighbors laughed, children danced beneath the amber leaves, and the old violinist nodded proudly with glistening eyes."
+        ],
+        translations: []
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     11. KANNADA — ಮಳೆಬಿಲ್ಲು ಮತ್ತು ಕಾಗದದ ಹಡಗು (The Rainbow and the Paper Boat)
+     -------------------------------------------------------------------------- */
+  {
+    id: "kn-malebillu-hadagu",
+    languageCode: "kn",
+    speechLang: "kn-IN",
+    languageName: "Kannada",
+    languageNative: "ಕನ್ನಡ",
+    fontClass: "font-kn",
+    title: "ಮಳೆಬಿಲ್ಲು ಮತ್ತು ಕಾಗದದ ಹಡಗು",
+    englishTitle: "The Rainbow and the Paper Boat",
+    author: "ಗೀತವಾಣಿ ಕಥಾ ಸಂಗ್ರಹ",
+    genre: "Friendship Fable",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-kn-2.svg",
+    accentColor: "#4BA0B8",
+    synopsis: "ಮಳೆಯ ನಂತರ ಆಕಾಶದಲ್ಲಿ ಮೂಡಿದ ಮಳೆಬಿಲ್ಲನ್ನು ನೋಡಿ ಸಂತಸಗೊಂಡ ಪುಟ್ಟ ಸುಮನ್, ತನ್ನ ಕಾಗದದ ಹಡಗಿನಲ್ಲಿ ಸ್ನೇಹದ ಸಂದೇಶವನ್ನು ಕಳುಹಿಸುವ ಸಿಹಿ ಕಥೆ.",
+    endWord: "ಮುಕ್ತಾಯ",
+    endWordEnglish: "The End",
+    moral: "ಪ್ರೀತಿಯಿಂದ ಹಂಚಿಕೊಂಡ ಸಣ್ಣ ಆನಂದವೂ ಮಳೆಬಿಲ್ಲಿನಂತೆ ಎಲ್ಲರ ಮನಸ್ಸನ್ನು ಬಣ್ಣಮಯಗೊಳಿಸುತ್ತದೆ.",
+    moralEnglish: "Even a small joy shared with love fills every heart with the colors of a rainbow.",
+    pages: [
+      {
+        chapterTitle: "ಮಳೆ ನಿಂತ ಸಂಜೆ",
+        englishChapterTitle: "The Evening After the Rain",
+        paragraphs: [
+          "ಜೋರಾಗಿ ಸುರಿದ ಮಳೆ ನಿಂತು ತಂಪಾದ ಗಾಳಿ ಬೀಸುತ್ತಿತ್ತು. ಊರಿನ ಕಿರುಹೊಳೆಯಲ್ಲಿ ತಿಳಿನೀರು ಜುಳುಜುಳು ಎಂದು ಹರಿಯುತ್ತಿತ್ತು. ಆಕಾಶದಲ್ಲಿ ಏಳು ಬಣ್ಣಗಳ ಭವ್ಯವಾದ ಮಳೆಬಿಲ್ಲು ಕಮಾನಿನಂತೆ ಮೂಡಿತ್ತು.",
+          "ಪುಟ್ಟ ಸುಮನ್ ತನ್ನ ನೋಟ್‌ಬುಕ್ ಹಾಳೆಯಿಂದ ಒಂದು ಸುಂದರವಾದ ಕಾಗದದ ಹಡಗನ್ನು ಮಡಚಿದನು. ಅದರ ಮೇಲೆ ನಗುತ್ತಿರುವ ಸೂರ್ಯನ ಚಿತ್ರ ಬಿಡಿಸಿ ನೀರಿನಲ್ಲಿ ಬಿಟ್ಟನು."
+        ],
+        translations: [
+          "After a gentle downpour, a cool breeze drifted across the village. Clear water rippled happily along the little stream while a vibrant seven-colored rainbow arched overhead.",
+          "Little Suman folded a crisp paper boat from a notebook page, sketched a smiling sun upon its sail, and set it gently afloat on the stream."
+        ]
+      },
+      {
+        chapterTitle: "ಮಳೆಬಿಲ್ಲಿನ ಪ್ರತಿಬಿಂಬ",
+        englishChapterTitle: "Reflection of the Rainbow",
+        paragraphs: [
+          "ಕಾಗದದ ಹಡಗು ನೀರಿನಲ್ಲಿ ತೇಲುತ್ತಾ ಮಳೆಬಿಲ್ಲಿನ ಬಣ್ಣದ ನೆರಳಿನ ಬಳಿ ತಲುಪಿತು. ಅದು ಹಡಗಿಗೆ “ನೀನು ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತಿದ್ದೀಯಾ?” ಎಂದು ಮೆಲ್ಲನೆ ಕೇಳಿತು.",
+          "ಹಡಗು ನಗುತ್ತಾ, “ಮುಂದಿನ ಊರಿನಲ್ಲಿ ಯಾರಾದರೂ ಬೇಸರದಲ್ಲಿದ್ದರೆ, ಅವರಿಗೆ ಈ ಸೂರ್ಯನ ನಗು ಕೊಟ್ಟು ಬರುತ್ತೇನೆ!” ಎಂದು ಉತ್ತರಿಸಿತು."
+        ],
+        translations: [
+          "Drifting steadily, the paper boat reached the shimmering reflection of the rainbow on the water. Softly the reflection asked, “Where are you sailing today?”",
+          "The boat replied cheerfully, “To the next village—if anyone feels sad there, I want to share this little smiling sun with them!”"
+        ]
+      },
+      {
+        chapterTitle: "ಹೊಸ ಗೆಳತಿ ದಿಯಾ",
+        englishChapterTitle: "A New Friend Named Diya",
+        paragraphs: [
+          "ಸ್ವಲ್ಪ ದೂರದಲ್ಲಿ ನದಿ ತೀರದ ಮೆಟ್ಟಿಲುಗಳ ಮೇಲೆ ಪುಟ್ಟ ದಿಯಾ ಒಬ್ಬಳೇ ಕುಳಿತಿದ್ದಳು. ಅವಳ ಬಳಿ ಆಡಲು ಆ ದಿನ ಗೆಳೆಯರಾರೂ ಇರಲಿಲ್ಲ.",
+          "ಅಲ್ಲಿಗೆ ಬಂದು ತಲುಪಿದ ಕಾಗದದ ಹಡಗನ್ನು ನೋಡಿ ದಿಯಾಳ ಮುಖ ಅರಳಿತು. ಅದರ ಮೇಲಿದ್ದ ನಗುವಿನ ಚಿತ್ರವನ್ನು ಕಂಡು ಅವಳು ತಕ್ಷಣವೇ ಇನ್ನೊಂದು ಹಡಗನ್ನು ಮಾಡಿ ಸುಮನ್ ಊರಿನ ದಿಕ್ಕಿಗೆ ಸ್ನೇಹದ ಹೂವನ್ನು ಸೇರಿಸಿ ಬಿಟ್ಟಳು."
+        ],
+        translations: [
+          "Further downstream upon the stone steps sat young Diya alone, wishing she had someone to play with that afternoon.",
+          "When the little paper boat floated right to her fingertips, her face lit up with delight. Seeing the smiling sun, she folded a second boat holding a tiny blossom and sailed it gently back."
+        ]
+      },
+      {
+        chapterTitle: "ಎರಡು ದಡಗಳ ಸ್ನೇಹ",
+        englishChapterTitle: "Friendship Across Two Banks",
+        paragraphs: [
+          "ಮರುದಿನ ಬೆಳಿಗ್ಗೆ ಸುಮನ್ ಮತ್ತು ದಿಯಾ ಆ ಕಿರುಹೊಳೆಯ ಸೇತುವೆಯ ಬಳಿ ಭೇಟಿಯಾದರು. ಒಂದು ಸಣ್ಣ ಕಾಗದದ ಹಡಗು ಅವರಿಬ್ಬರನ್ನೂ ಶಾಶ್ವತ ಗೆಳೆಯರನ್ನಾಗಿ ಮಾಡಿತ್ತು.",
+          "ಆ ದಿನದಿಂದ ಮಳೆಬಂದಾಗಲೆಲ್ಲಾ ಆಕಾಶದ ಮಳೆಬಿಲ್ಲು ಆ ಪುಟ್ಟ ಸ್ನೇಹಿತರ ನಗುವನ್ನು ನೋಡಿ ಇನ್ನಷ್ಟು ಉಜ್ವಲವಾಗಿ ಹೊಳೆಯುತ್ತಿತ್ತು."
+        ],
+        translations: [
+          "The very next morning, Suman and Diya met by the stone footbridge. One simple paper boat had tied their hearts together in lasting friendship.",
+          "Ever since, whenever the rains clear, the rainbow seems to glow even brighter above the laughter of those two young friends."
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     12. HINDI — बोलने वाला नीम का पेड़ (The Whispering Neem Tree)
+     -------------------------------------------------------------------------- */
+  {
+    id: "hi-neem-ka-ped",
+    languageCode: "hi",
+    speechLang: "hi-IN",
+    languageName: "Hindi",
+    languageNative: "हिन्दी",
+    fontClass: "font-hi",
+    title: "बोलने वाला नीम का पेड़",
+    englishTitle: "The Whispering Neem Tree",
+    author: "गीतवाणी कथा संसार",
+    genre: "Wisdom Tale",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-hi-2.svg",
+    accentColor: "#509652",
+    synopsis: "गाँव के आँगन में खड़े एक पुराने नीम के पेड़ ने अपनी शीतल छाया और मीठी सरसराहट से बच्चों को सबसे कीमती पाठ सिखाया।",
+    endWord: "समाप्त",
+    endWordEnglish: "The End",
+    moral: "जो शांत रहकर दूसरों को छाया और सुकून देता है, वही सचमुच महान होता है।",
+    moralEnglish: "True greatness belongs to those who quietly offer shade and comfort to others.",
+    pages: [
+      {
+        chapterTitle: "आँगन का पुराना मित्र",
+        englishChapterTitle: "The Old Friend in the Courtyard",
+        paragraphs: [
+          "सूरजपुर गाँव के बीचोंबीच एक विशाल और हरा-भरा नीम का पेड़ खड़ा था। गर्मी की तपती दोपहर हो या शाम की हल्की ठंडक, गाँव के बूढ़े और बच्चे हमेशा उसी की शीतल छाया में बैठते थे।",
+          "नन्ही राधा को लगता था कि जब हवा उसकी टहनियों से होकर गुजरती है, तो पेड़ कोई मधुर कहानी फुसफुसाता है।"
+        ],
+        translations: [
+          "Right at the heart of Surajpur village stood a grand, leafy neem tree. Whether during warm summer afternoons or peaceful twilight hours, elders and children always gathered beneath its cooling canopy.",
+          "Little Radha believed that whenever the breeze swept through its branches, the old tree whispered gentle stories."
+        ]
+      },
+      {
+        chapterTitle: "राधा का सवाल",
+        englishChapterTitle: "Radha’s Question",
+        paragraphs: [
+          "एक दिन राधा पेड़ के तने से टिककर बैठ गई और उदास होकर बोली, “दादा नीम, मैं बहुत छोटी हूँ और मेरे पास देने के लिए कुछ भी बड़ा नहीं है। मैं दूसरों की मदद कैसे करूँ?”",
+          "हवा का एक कोमल झोंका आया। पत्तों ने मानो उत्तर दिया, “मेरे पास न तो मीठे आम हैं और न सोने के फल, फिर भी मैं जो छाया और हवा बाँटता हूँ, वही सबको सुखी करती है।”"
+        ],
+        translations: [
+          "One evening Radha leaned softly against the trunk and asked sadly, “Grandpa Neem, I am so small and have nothing grand to give. How can I ever help others?”",
+          "A tender breeze rustled overhead, as though the leaves replied, “I bear neither sweet mangoes nor golden fruit—yet the quiet shade and fresh air I share bring comfort to everyone.”"
+        ]
+      },
+      {
+        chapterTitle: "मिट्टी का एक दीया",
+        englishChapterTitle: "A Single Clay Lamp",
+        paragraphs: [
+          "उस शाम राधा ने आँगन में पड़ा एक सूखा पत्ता उठाया, पक्षियों के लिए पानी का सकोरा रखा और पेड़ के नीचे एक छोटा-सा मिट्टी का दीया जलाकर रख दिया।",
+          "कुछ ही देर में थके हुए राहगीर वहाँ रुके, शीतल जल पिया और मुस्कराते हुए राधा को आशीर्वाद दिया।"
+        ],
+        translations: [
+          "That evening Radha swept away fallen twigs, placed a clean bowl of water for the sparrows, and lit one small clay lamp beside the roots.",
+          "Soon tired travelers paused beneath the branches, drank the cool water, and offered Radha warm blessings and smiles."
+        ]
+      },
+      {
+        chapterTitle: "सच्चा उपहार",
+        englishChapterTitle: "The Truest Gift",
+        paragraphs: [
+          "अब राधा हर रोज सुबह नीम के पेड़ के पास जाती और मुस्कराती। उसे समझ आ गया था कि मदद करने के लिए धन नहीं, बस एक शांत और दयालु मन चाहिए।",
+          "और नीम का वह बूढ़ा पेड़ अपनी हर सरसराहट में मानो उसी प्रेम भरे गीत को दोहराता रहता था।"
+        ],
+        translations: [
+          "From then on, Radha visited the neem tree every morning with a joyful smile. She knew now that kindness never requires riches—only a calm, generous heart.",
+          "And the old neem tree kept humming that gentle song of warmth in every passing breeze."
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     13. TELUGU — నక్షత్రాల తోట (The Garden of Stars)
+     -------------------------------------------------------------------------- */
+  {
+    id: "te-nakshatrala-thota",
+    languageCode: "te",
+    speechLang: "te-IN",
+    languageName: "Telugu",
+    languageNative: "తెలుగు",
+    fontClass: "font-te",
+    title: "నక్షత్రాల తోట",
+    englishTitle: "The Garden of Stars",
+    author: "గీతవాణి కథా మాలిక",
+    genre: "Nighttime Wonder",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-te-2.svg",
+    accentColor: "#6372C2",
+    synopsis: "రాత్రివేళ ఆకాశంలోని నక్షత్రాలను చూసి ఆశ్చర్యపోయే చిన్నారి కావ్య, తన కలలలో బంగారు నక్షత్ర పువ్వులు పూసే అద్భుత తోటను సందర్శించే కథ.",
+    endWord: "సమాప్తం",
+    endWordEnglish: "The End",
+    moral: "మనసులోని మంచి ఆలోచనలే రాత్రి ఆకాశంలోని నక్షత్రాల్లా ప్రకాశిస్తాయి.",
+    moralEnglish: "Gentle thoughts shine just like bright stars in the midnight sky.",
+    pages: [
+      {
+        chapterTitle: "వెన్నెల రాత్రి",
+        englishChapterTitle: "The Moonlit Night",
+        paragraphs: [
+          "వేసవి రాత్రుల్లో ఇంటి డాబాపై పడుకుని ఆకాశంలోని చుక్కలను లెక్కించడం చిన్నారి అంజలికి ఎంతో ఇష్టం.",
+          "ఒకరోజు అర్థనెల వెన్నెలలో మెరిసే ఓ పువ్వు లాంటి చుక్క మెల్లగా కిందికి జారి, తన పెరటి మట్టిలో పడినట్లు ఆమెకు అనిపించింది."
+        ],
+        translations: [
+          "On warm summer nights, little Anjali loved lying on the terrace gazing upward and counting twinkling stars.",
+          "One crescent-lit evening, she imagined a radiant tiny spark drifting gently down to settle inside her backyard garden."
+        ]
+      },
+      {
+        chapterTitle: "వెండి నీళ్ల జలపాతం",
+        englishChapterTitle: "Watering With Kindness",
+        paragraphs: [
+          "కలలో అంజలి బంగారు నీళ్ల డబ్బా పట్టుకుని ఆ తోటలోకి అడుగుపెట్టింది. ప్రతి మొక్క దగ్గర నిలబడి ప్రేమగా ఒక్క చిరునవ్వు నవ్వి, వెన్నెల చుక్కలను పోసింది.",
+          "ఆశ్చర్యంగా వెంటనే ఆ మొక్కలపై నీలి, గులాబీ, బంగారు రంగుల నక్షత్ర పువ్వులు వికసించడం మొదలైంది!"
+        ],
+        translations: [
+          "In her dream, Anjali stepped into the courtyard carrying a golden watering can. Beside every sprout she smiled warmly and poured glittering drops of moonlight.",
+          "Instantly, star-shaped blossoms in blue, rose, and gold unfolded across the quiet garden!"
+        ]
+      },
+      {
+        chapterTitle: "తోట రహస్యం",
+        englishChapterTitle: "Secret of the Star Garden",
+        paragraphs: [
+          "అంజలి అక్కడ కనిపించిన చందమామను అడిగింది, “ఈ పువ్వులు ఇంత అందంగా ఎలా వికసించాయి?”",
+          "చందమామ మృదువుగా నవ్వి, “నువ్వు పగలంతా అందరికీ చెప్పిన మంచి మాటలే రాత్రి పూట ఇక్కడ నక్షత్ర పువ్వులుగా పూస్తాయి!” అని చెప్పాడు."
+        ],
+        translations: [
+          "Anjali asked the smiling crescent moon, “How did these blossoms grow so bright and lovely?”",
+          "The moon replied gently, “Every kind word you share during the day blooms as a golden star flower by night!”"
+        ]
+      },
+      {
+        chapterTitle: "ఉదయపు కాంతి",
+        englishChapterTitle: "Morning Glow",
+        paragraphs: [
+          "మరుసటి ఉదయం అంజలి ఆనందంగా నిద్రలేచి, తన అమ్మకు, తమ్ముడికి, స్నేహితులకు ప్రేమగా పలకరించింది.",
+          "ఆమెకు ఇప్పుడు తెలుసు—ప్రపంచంలోనే అందమైన నక్షత్రాల తోట మన మంచి పనులతోనే పెరుగుతుంది!"
+        ],
+        translations: [
+          "The next morning Anjali woke beaming, greeting her mother, younger brother, and friends with extra warmth.",
+          "Now she knew the sweetest secret: the loveliest garden of stars grows inside every kind deed."
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     14. TAMIL — காலையின் முதல் பறவை (The First Bird of Morning)
+     -------------------------------------------------------------------------- */
+  {
+    id: "ta-kalai-paravai",
+    languageCode: "ta",
+    speechLang: "ta-IN",
+    languageName: "Tamil",
+    languageNative: "தமிழ்",
+    fontClass: "font-ta",
+    title: "காலையின் முதல் பறவை",
+    englishTitle: "The First Bird of Morning",
+    author: "கீதவாணி கதைக் களஞ்சியம்",
+    genre: "Inspirational Tale",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-ta-2.svg",
+    accentColor: "#DF7F56",
+    synopsis: "இருள் விலகாத அதிகாலையிலேயே நம்பிக்கையோடு தன் முதல் பாடலைப் பாடி, சூரிய உதயத்தை வரவேற்கும் ஒரு துணிச்சலான குட்டிப் பறவையின் கதை.",
+    endWord: "முற்றும்",
+    endWordEnglish: "The End",
+    moral: "நம்பிக்கையோடு முன்வைக்கும் முதல் குரலே ஓர் அழகான புதிய நாளின் தொடக்கம்.",
+    moralEnglish: "A brave voice of hope is always the first sign of a bright new dawn.",
+    pages: [
+      {
+        chapterTitle: "அதிகாலை மௌனம்",
+        englishChapterTitle: "Silence Before Dawn",
+        paragraphs: [
+          "நீலமலைத் தொடரின் உச்சியில் அதிகாலை இன்னும் விடியவில்லை. மேகங்கள் எல்லாம் அமைதியாகத் தூங்கிக்கொண்டிருந்தன.",
+          "ஒரு பூங்கொப்பில் அமர்ந்திருந்த “இளம்பிறை” என்ற குட்டிப் பறவை மட்டும் தன் கண்களைத் திறந்து கிழக்குத் திசையை ஆசையோடு பார்த்தது."
+        ],
+        translations: [
+          "High across the Blue Hills, dawn had not yet broken. Soft clouds rested quietly across the valley.",
+          "Perched upon a blossoming branch, a tiny songbird named Ilampirai opened its eyes early and gazed eagerly toward the eastern horizon."
+        ]
+      },
+      {
+        chapterTitle: "முதல் இனிய குரல்",
+        englishChapterTitle: "The First Sweet Song",
+        paragraphs: [
+          "“இன்னும் சூரியனே வரவில்லையே, ஏன் இப்போதே பாடுகிறாய்?” என்று பக்கத்து அணில் சோம்பலாகக் கேட்டது.",
+          "குட்டிப் பறவை புன்னகைத்து, “ஒளி வரக் காத்திருப்பதை விட, அதை அன்போடு வரவேற்பதே அழகு!” என்று கூறி தன் மெல்லிய குரலில் பாடத் தொடங்கியது."
+        ],
+        translations: [
+          "“The sun has not even risen yet—why sing so early?” asked a sleepy squirrel perched nearby.",
+          "The little bird smiled and answered, “Rather than merely waiting for the light, it is sweeter to welcome it warmly!” And so it began its gentle melody."
+        ]
+      },
+      {
+        chapterTitle: "தங்க நிறக் கதிர்கள்",
+        englishChapterTitle: "Golden Sunbeams",
+        paragraphs: [
+          "அதன் இனிய குரலைக் கேட்டு மெல்ல மற்ற பறவைகளும் விழித்துக்கொண்டு சேர்ந்து பாடின. கொஞ்ச நேரத்திலேயே மலைகளின் பின்னால் இருந்து தங்க நிறச் சூரியக் கதிர்கள் வெளியே எட்டிப் பார்த்தன.",
+          "பூக்கள் எல்லாம் மலர்ந்து அந்த அதிகாலையை வரவேற்றன."
+        ],
+        translations: [
+          "Hearing that cheerful call, neighboring birds stirred awake and joined the chorus. Moments later, golden sunbeams peeked warmly over the purple mountain ridge.",
+          "Every blossom in the valley opened its petals to greet the glowing morning."
+        ]
+      },
+      {
+        chapterTitle: "புதிய நம்பிக்கை",
+        englishChapterTitle: "Fresh Hope",
+        paragraphs: [
+          "அன்று முதல் அந்த மலைக்கிராமத்து மக்கள் அனைவரும் அந்த முதல் பறவையின் பாடலோடு புத்துணர்ச்சியോടെ எழுந்தனர்.",
+          "சிறியதொரு நம்பிக்கைக் குரல் ஓர் இருண்ட இரவையே வெளிச்சமாக்கும் என்பது அனைவருக்கும் புரிந்தது."
+        ],
+        translations: [
+          "From that day forward, the villagers woke each morning with fresh energy to the song of that brave little bird.",
+          "Everyone understood: a single hopeful voice can turn even the quietest night into golden light."
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     15. MALAYALAM — പൂമ്പാറ്റയുടെ സ്വപ്നം (The Butterfly's Dream)
+     -------------------------------------------------------------------------- */
+  {
+    id: "ml-poombattayude-swapnam",
+    languageCode: "ml",
+    speechLang: "ml-IN",
+    languageName: "Malayalam",
+    languageNative: "മലയാളം",
+    fontClass: "font-ml",
+    title: "പൂമ്പാറ്റയുടെ സ്വപ്നം",
+    englishTitle: "The Butterfly's Dream",
+    author: "ഗീതവാണി കഥാലോകം",
+    genre: "Nature Fable",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-ml-2.svg",
+    accentColor: "#388573",
+    synopsis: "ഇലത്തുമ്പിൽ നിന്നും ആകാശം മുട്ടെ പറക്കാൻ സ്വപ്നം കണ്ട ഒരു കുഞ്ഞിപ്പുഴു, ക്ഷമയോടെ കാത്തിരുന്ന് മനോഹരമായ പൂമ്പാറ്റയായി മാറുന്ന കഥ.",
+    endWord: "സമാപ്തം",
+    endWordEnglish: "The End",
+    moral: "ക്ഷമയും പ്രത്യാശയും ഉണ്ടെങ്കിൽ നമ്മുടെ ഏറ്റവും വലിയ സ്വപ്നങ്ങളും ചിറകുകൾ വെക്കും.",
+    moralEnglish: "With patience and hope, even our quietest dreams eventually grow wings.",
+    pages: [
+      {
+        chapterTitle: "പച്ചിലയിലെ ചെറിയ വീട്",
+        englishChapterTitle: "A Little Home on a Leaf",
+        paragraphs: [
+          "തണുത്ത മഞ്ഞുതുള്ളികൾ തിളങ്ങുന്ന പൂന്തോട്ടത്തിലെ ഒരു പച്ചിലയിൽ കുഞ്ഞിപ്പുഴു ചിന്നു താമസിച്ചിരുന്നു.",
+          "ഓരോ ദിവസവും മുകളിലൂടെ പറന്നുപോകുന്ന വർണ്ണപ്പൂമ്പാറ്റകളെ നോക്കി ചിന്നു സ്വപ്നം കാണുമായിരുന്നു: “എനിക്കും എന്നെങ്കിലും ഇതുപോലെ പറക്കാനാകുമോ?”"
+        ],
+        translations: [
+          "Upon a cool emerald leaf glittering with morning dew lived a tiny caterpillar named Chinnu.",
+          "Each day, watching vibrant butterflies dance overhead, Chinnu wondered softly, “Will I ever soar through the sunlit sky like that?”"
+        ]
+      },
+      {
+        chapterTitle: "കാത്തിരിപ്പിന്റെ നാളുകൾ",
+        englishChapterTitle: "Days of Quiet Patience",
+        paragraphs: [
+          "ഒരുനാൾ മുത്തശ്ശി മരം ചിന്നുവിനോട് പറഞ്ഞു, “ധൃതി കൂട്ടേണ്ട കുഞ്ഞേ. നല്ല കാര്യങ്ങൾക്കൊക്കെ അതിന്റേതായ സമയമുണ്ട്. സമാധാനമായി കാത്തിരിക്കൂ.”",
+          "ചിന്നു വിശ്വാസത്തോടെ തന്റെ കൊച്ചുകൂട്ടിൽ ചുരുണ്ടുകൂടി, മനോഹരമായ പൂക്കളുടെ സ്വപ്നങ്ങൾ കണ്ടുകൊണ്ട് ഉറങ്ങി."
+        ],
+        translations: [
+          "One afternoon Grandmother Tree whispered gently, “Never rush, little one. Wonderful transformations take time. Rest peacefully and trust.”",
+          "With quiet faith, Chinnu curled inside a cozy cocoon, dreaming warmly of sunlit gardens and open breezes."
+        ]
+      },
+      {
+        chapterTitle: "ആദ്യത്തെ ചിറകടിയൊച്ച",
+        englishChapterTitle: "The First Flutter",
+        paragraphs: [
+          "ഒരു പ്രഭാതത്തിൽ ഇളംവെയിൽ തട്ടിയപ്പോൾ കൂട് പതുക്കെ തുറന്നു. മഞ്ഞയും നീലയും ഓറഞ്ചും കലർന്ന മനോഹരമായ ചിറകുകളോടെ ചിന്നു പുറത്തുവന്നു!",
+          "ആദ്യമായി ആകാശത്തേക്ക് ചിറകടിച്ചുയർന്നപ്പോൾ താഴെയുള്ള പൂക്കളെല്ലാം സന്തോഷത്തോടെ തലയാട്ടി അഭിനന്ദിച്ചു."
+        ],
+        translations: [
+          "One golden morning, touched by gentle sunbeams, the cocoon softly opened. Chinnu emerged wearing radiant wings of amber, sapphire, and coral!",
+          "As it lifted into its very first flight, every blossom below nodded joyfully in celebration."
+        ]
+      },
+      {
+        chapterTitle: "പുതിയ ആകാശം",
+        englishChapterTitle: "A Bright New Sky",
+        paragraphs: [
+          "ചിന്നു ഇപ്പോൾ പഴയ ഇലത്തുമ്പിലിരിക്കുന്ന മറ്റൊരു കുഞ്ഞിപ്പുഴുവിനോട് സ്നേഹപൂർവ്വം പറഞ്ഞു, “ധൈര്യമായിരിക്കൂ കൂട്ടുകാരാ, നിന്റെ സ്വപ്നങ്ങളും ഉടനെ പറന്നുയരും.”",
+          "ക്ഷമയോടെ ശ്രമിക്കുന്ന ഏതൊരാൾക്കും ജീവിതം മനോഹരമായ ചിറകുകൾ നൽകും എന്ന് ചിന്നു ലോകത്തോട് പറഞ്ഞു."
+        ],
+        translations: [
+          "Soon Chinnu fluttered kindly beside another little caterpillar resting on a leaf and whispered, “Take heart, friend—your dreams will take wing very soon too.”",
+          "Chinnu carried its gentle truth across every flower: patience always rewards the hopeful heart with wings."
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     16. TULU — ಮಲ್ಲಿಗೆದ ಮದಿಮೆ (The Jasmine's Gift)
+     -------------------------------------------------------------------------- */
+  {
+    id: "tcy-mallige-poovu",
+    languageCode: "tcy",
+    speechLang: "kn-IN",
+    languageName: "Tulu",
+    languageNative: "ತುಳು",
+    fontClass: "font-kn",
+    title: "ಮಲ್ಲಿಗೆದ ಮದಿಮೆ",
+    englishTitle: "The Jasmine's Gift",
+    author: "ಗೀತವಾಣಿ ಕರಾವಳಿ ಕತೆ",
+    genre: "Karavali Heritage",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-tcy-2.svg",
+    accentColor: "#428252",
+    synopsis: "ಉಡುಪಿ ಮಲ್ಲಿಗೆದ ಕಂಪುದಲೆಕ, ತುಳುನಾಡುದ ಅಜ್ಜಿನ ಅಂಗಳಡ್ ಅರಳಿನ ಒಂಜಿ ಮಲ್ಲಿಗೆ ಪೂವು ಊರುದ ಜನಕ್ಲೆಗ್ ಎಂಚ ಪ್ರೀತಿ ಪಂಚ್ಂಡ್ ಪನ್ಪಿನ ಪೊರ್ಲುದ ಕತೆ.",
+    endWord: "ಮುಗಿಂಡ್",
+    endWordEnglish: "The End",
+    moral: "ಪೊರ್ಲುದ ಕಂಪು ಬೊಕ್ಕ ದಯೆದ ಗುಣ ದೀಪದ ಬೆಳಕುಲೆಕ ಎಲ್ಲಾ ಕಡೆ ಪಸರುಂಡು.",
+    moralEnglish: "Pure fragrance and a generous spirit spread everywhere like the glow of an evening lamp.",
+    pages: [
+      {
+        chapterTitle: "ಅಂಗಳದ ಮಲ್ಲಿಗೆ ಬಳ್ಳಿ",
+        englishChapterTitle: "The Jasmine Vine in the Courtyard",
+        paragraphs: [
+          "ಕರಾವಳಿದ ಪೊರ್ಲುದ ಊರುಡು, ಪದ್ಮಾವತಿ ಅಜ್ಜಿನ ಅಂಗಳಡ್ ಒಂಜಿ ಪಚ್ಚೆ ಮಲ್ಲಿಗೆದ ಬಳ್ಳಿ ಇತ್ತ್ಂಡ್. ಪ್ರತಿದಿನ ಕಾಂಡೆ ಮಂಜುದ ಹನಿ ಬೂರ್ನಗ ಆ ಬಳ್ಳಿಡ್ ಬೊಳ್ಳಿದಲೆಕ ಮಲ್ಲಿಗೆದ ಮೊಗ್ಗುಳು ಅರಳೊಂದಿತ್ತುವ.",
+          "ಆ ಮಲ್ಲಿಗೆದ ಕಂಪು ಇಡೀ ಬೀದಿಗ್ ಪಸರಿದ್ ಜನಕ್ಲೆನ ಮನಸ್ಸ್‌ನ್ ಖುಷಿ ಮಲ್ಪೊಂದಿತ್ತ್ಂಡ್."
+        ],
+        translations: [
+          "In a lovely coastal village of Tulunadu, Grandmother Padmavati tended a lush green jasmine vine beside her courtyard. Every misty dawn, silvery-white buds blossomed across its leaves.",
+          "Their sweet fragrance drifted down the entire lane, bringing a calm smile to everyone passing by."
+        ]
+      },
+      {
+        chapterTitle: "ಎಲ್ಯ ಪೂವು, ಮಲ್ಲ ಆಸೆ",
+        englishChapterTitle: "A Small Blossom, A Big Wish",
+        paragraphs: [
+          "ಆ ಬಳ್ಳಿಡ್ ಅರಳಿನ ಒಂಜಿ ಎಲ್ಯ ಮಲ್ಲಿಗೆ ಪೂವು ಯೋಚನೆ ಮಲ್ತ್ಂಡ್: “ಯಾನ್ ಮಸ್ತ್ ಎಲ್ಯೆ, ಆಂಡ ಯಾನ್ ಊರುದ ಒಂಜಿ ಮಲ್ಲ ಸಂತೋಷಗ್ ಪಾಲುದಾರೆ ಆವೊಡು.”",
+          "ಅಪಗ ಅಜ್ಜಿ ಆ ಪೂನು ಪ್ರೀತಿಡ್ ಪರ್ಪಿದ್ ತುಳಸಿ ಕಟ್ಟೆದ ದೀಪದ ಕೈತಲ್ ದೀತೆರ್. ಇನ್ನಗ ಅಯಿಟ್ ಉಳಿದ ಪೂನು ಮಾಲೆ ಕಟ್ಟಿದ್ ಪಕ್ಕದ ಮನೆದ ಎಲ್ಯ ಮಗಳೆಗ್ ಕೊರಿಯೆರ್."
+        ],
+        translations: [
+          "One little jasmine blossom whispered to itself, “I am tiny, yet I wish to bring someone real joy today.”",
+          "Gently Grandmother plucked it to place beside the evening tulsi lamp, and wove the remaining buds into a tiny garland for a young girl next door."
+        ]
+      },
+      {
+        chapterTitle: "ಪೂವುದ ಕಂಪು",
+        englishChapterTitle: "Spreading Warmth",
+        paragraphs: [
+          "ಆ ಎಲ್ಯ ಮಗಳ್ ಆ ಮಲ್ಲಿಗೆ ಮಾಲೆನ್ ತಲೆಕ್ ದೀದ್ ನಗುನಗ ಇಡೀ ಮನೆ ಸಂತೋಷಡ್ ತುಂಬಿಂಡ್. ದೀಪದ ಬೆಳಕುಡ್ ಆ ಮಲ್ಲಿಗೆದ ಬೊಳ್ಳಿದ ಬಣ್ಣ ಇನ್ನಷ್ಟು ಮಿನುಗಿಂಡ್.",
+          "ಪೂವು ತಾನ್ ಎಲ್ಯ ಆದಿತ್ತ್ಂಡಲ, ಪ್ರೀತಿದ ಸೇವೆಡ್ ಜೀವನ ಪೂರ್ಣ ಆಂಡ್ ಪನ್ದ್ ಖುಷಿ ಪಟ್ಂಡ್."
+        ],
+        translations: [
+          "When the little girl wore the fragrant jasmine garland in her hair and laughed brightly, the whole house glowed with happiness. Beside the lamp, the ivory petals shimmered softly.",
+          "Even though it was small, the blossom felt complete—its gift of love had brightened an entire evening."
+        ]
+      },
+      {
+        chapterTitle: "ನಮ್ಮ ಊರುದ ಸೊಬಗು",
+        englishChapterTitle: "Beauty of Our Heritage",
+        paragraphs: [
+          "ಇನಿಲಾ ತುಳುನಾಡುದ ಪ್ರತಿಯೊಂಜಿ ಇಲ್ಲ್‌ಡ್ ಮಲ್ಲಿಗೆ ಪೂವು ಬೊಕ್ಕ ದೀಪದ ಬೆಳಕು ಪ್ರೀತಿ, ಶಾಂತಿ, ಬೊಕ್ಕ ಒಗ್ಗಟ್ಟುನು ನೆನಪು ಮಲ್ಪುಂಡು.",
+          "ಪೊರ್ಲುದ ಕಂಪು ಎಪೊಲ ಬೇತೆಕ್ಲೆನ್ ಖುಷಿ ಮಲ್ಪುನ ಮಾರ್ಗೊಡು ಉಪ್ಪುಂಡು."
+        ],
+        translations: [
+          "Even today, in every courtyard across Tulunadu, fresh jasmine and glowing brass lamps remind everyone of peace, kindness, and togetherness.",
+          "True beauty always lives in sharing warmth and fragrance with those around us."
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     17. SPANISH — La Carta en el Viento (The Letter in the Wind)
+     -------------------------------------------------------------------------- */
+  {
+    id: "es-carta-viento",
+    languageCode: "es",
+    speechLang: "es-ES",
+    languageName: "Spanish",
+    languageNative: "Español",
+    fontClass: "font-latin",
+    title: "La Carta en el Viento",
+    englishTitle: "The Letter in the Wind",
+    author: "Colección Geethavani",
+    genre: "Poetic Adventure",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-es-2.svg",
+    accentColor: "#B8475B",
+    synopsis: "Una carta sellada con lacre rojo viaja sobre las colinas impulsada por la brisa del mar hasta encontrar el corazón que más necesitaba leerla.",
+    endWord: "Fin",
+    endWordEnglish: "The End",
+    moral: "Un mensaje escrito con sinceridad siempre encuentra el camino hacia quien lo necesita.",
+    moralEnglish: "A message written with sincerity always finds the heart that needs it most.",
+    pages: [
+      {
+        chapterTitle: "El Sobre de Lacre",
+        englishChapterTitle: "The Wax-Sealed Envelope",
+        paragraphs: [
+          "En un pueblo blanco junto al acantilado, Mateo escribió una breve nota sin poner nombre en el sobre. Solo decía: «Hoy has hecho algo bueno, aunque nadie lo haya visto».",
+          "La selló con una gota de lacre rojo y dejó que la cálida brisa de la tarde la levantara con suavidad sobre los tejados."
+        ],
+        translations: [
+          "In a whitewashed village perched above the coastal cliffs, Mateo wrote a brief note without adding a name to the envelope. It simply read: “Today you did something good, even if nobody noticed.”",
+          "He sealed it with a drop of crimson wax and let the warm afternoon breeze lift it softly above the terracotta rooftops."
+        ]
+      },
+      {
+        chapterTitle: "Sobre el Mar y las Colinas",
+        englishChapterTitle: "Over Sea and Hills",
+        paragraphs: [
+          "La carta bailó entre gaviotas y hojas doradas de otoño, cruzando campos de trigo y pequeños puentes de piedra.",
+          "Ningún viento la arrugó; parecía saber exactamente dónde debía aterrizar."
+        ],
+        translations: [
+          "The letter danced between seagulls and drifting autumn leaves, gliding over wheat fields and narrow stone bridges.",
+          "No gust ruffled its edges; it seemed to know precisely where it belonged."
+        ]
+      },
+      {
+        chapterTitle: "Un Descubrimiento Inesperado",
+        englishChapterTitle: "An Unexpected Discovery",
+        paragraphs: [
+          "Al caer la tarde, el sobre se posó frente al banco donde descansaba Elena, una joven panadera cansada tras un largo día ayudando a una vecina anciana.",
+          "Al romper el sello y leer la frase, sus ojos brillaron y sintió un calor inmenso en el pecho."
+        ],
+        translations: [
+          "Toward dusk, the envelope drifted softly onto the bench where Elena rested—a young baker tired after a long day spent helping an elderly neighbor.",
+          "As she broke the seal and read the gentle line, her eyes lit up with warmth and quiet relief."
+        ]
+      },
+      {
+        chapterTitle: "La Cadena de Esperanza",
+        englishChapterTitle: "A Chain of Hope",
+        paragraphs: [
+          "A la mañana siguiente, Elena escribió tres cartas nuevas y las dejó volar desde su ventana.",
+          "Así comprendió el pueblo entero que una palabra de ánimo lanzada al viento regresa multiplicada en sonrisas."
+        ],
+        translations: [
+          "The next morning, Elena wrote three brand-new letters and released them gently from her window.",
+          "Soon the whole town learned that one word of encouragement carried by the wind always returns multiplied in smiles."
+        ]
+      }
+    ]
+  },
+
+  /* --------------------------------------------------------------------------
+     18. FRENCH — Le Boulanger des Étoiles (The Baker of Stars)
+     -------------------------------------------------------------------------- */
+  {
+    id: "fr-boulanger-etoiles",
+    languageCode: "fr",
+    speechLang: "fr-FR",
+    languageName: "French",
+    languageNative: "Français",
+    fontClass: "font-latin",
+    title: "Le Boulanger des Étoiles",
+    englishTitle: "The Baker of Stars",
+    author: "Éditions Geethavani",
+    genre: "Cozy Fantasy",
+    readingTime: "5 min read",
+    ageGroup: "All Ages",
+    coverImage: "assets/cover-fr-2.svg",
+    accentColor: "#D99A42",
+    synopsis: "Dans une ruelle pavée de nuit, un boulanger généreux pétrit des croissants dorés avec un soupçon de poussière d'étoiles pour réchauffer les cœurs.",
+    endWord: "Fin",
+    endWordEnglish: "The End",
+    moral: "La chaleur du partage rend même la nuit la plus froide douce et lumineuse.",
+    moralEnglish: "The warmth of sharing makes even the coldest night soft and luminous.",
+    pages: [
+      {
+        chapterTitle: "La Petite Vitrine Dorée",
+        englishChapterTitle: "The Golden Window",
+        paragraphs: [
+          "Chaque nuit à trois heures, une seule lumière s'allumait dans la rue des Lilas. C'était la boulangerie de Monsieur Henri, dont l'auvent rouge semblait sourire aux voyageurs fatigués.",
+          "En pétrissant sa pâte tiède, Henri ouvrait toujours un coin de lucarne pour laisser entrer une pincée de clarté lunaire."
+        ],
+        translations: [
+          "Every night at three o'clock, a single warm window glowed along Rue des Lilas. It belonged to Monsieur Henri's bakery, whose striped awning seemed to smile warmly at weary travelers.",
+          "While kneading his warm dough, Henri always cracked the skylight open just enough to invite in a pinch of moonlight."
+        ]
+      },
+      {
+        chapterTitle: "Un Ingrédient Secret",
+        englishChapterTitle: "A Secret Ingredient",
+        paragraphs: [
+          "Personne ne savait pourquoi ses croissants en forme de lune avaient toujours le goût de l'enfance et du repos.",
+          "« Mon secret est simple », murmurait Henri à son chat endormi. « Je garde toujours un premier pain chaud pour quelqu'un qui n'a rien demandé. »"
+        ],
+        translations: [
+          "Nobody quite knew why his crescent-shaped croissants tasted so deeply of childhood and peace.",
+          "“My secret is simple,” Henri whispered softly to his sleeping cat. “I always save the very first warm loaf for someone who hasn't even asked.”"
+        ]
+      },
+      {
+        chapterTitle: "La Nuit d'Hiver",
+        englishChapterTitle: "The Winter Night",
+        paragraphs: [
+          "Un soir de grand froid, une famille fraîchement arrivée en ville s'arrêta devant la vitrine brillante, grelottant sous son manteau.",
+          "Henri ouvrit aussitôt la porte, servit du chocolat fumant et des brioches scintillantes de sucre doré, transformant leur inquiétude en rires doux."
+        ],
+        translations: [
+          "One chilly winter night, a family who had just arrived in town paused beneath the glowing awning, shivering in their coats.",
+          "Henri immediately swung the door open, offering steaming cocoa and brioche dusted with golden sugar, turning their quiet worry into warm laughter."
+        ]
+      },
+      {
+        chapterTitle: "Le Ciel Au-Dessus du Four",
+        englishChapterTitle: "The Sky Above the Oven",
+        paragraphs: [
+          "Lorsque le soleil se leva, la rue entière sentait la vanille, la cannelle et l'amitié.",
+          "Au-dessus des cheminées brillaient encore trois petites étoiles, heureuses d'avoir trouvé la boulangerie la plus chaleureuse du monde."
+        ],
+        translations: [
+          "By sunrise, the whole cobblestone lane smelled of vanilla, cinnamon, and kindness.",
+          "High above the zinc chimneys lingered three bright little stars, delighted to have found the warmest bakery in the world."
+        ]
+      }
+    ]
   }
 ];

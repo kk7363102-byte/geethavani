@@ -4,19 +4,19 @@ A multi-language illustrated storybook reader web app (PWA) featuring stories ac
 
 Every storybook concludes with the dedication plaque: **Designed and Developed by Koushik Shetty**.
 
-## Included Languages
+## Included Languages (18 Storybooks)
 
-| Language | Script | Storybook |
+| Language | Script | Storybooks |
 | --- | --- | --- |
-| English | English | *The Lantern Maker's Song* |
-| Kannada | ಕನ್ನಡ | *ನಕ್ಷತ್ರಗಳ ದಾರಿ* (*The Path of Stars*) |
-| Hindi | हिन्दी | *चाँद और नन्ही नाव* (*The Moon and the Little Boat*) |
-| Telugu | తెలుగు | *వేణువు రహస్యం* (*The Secret of the Flute*) |
-| Tamil | தமிழ் | *மழைத் துளியின் பயணம்* (*Journey of a Raindrop*) |
-| Malayalam | മലയാളം | *കടൽക്കരയിലെ വിളക്ക്* (*The Lamp by the Sea*) |
-| Tulu | ತುಳು | *ಕಡಲ ತೀರದ ಸಿರಿಗತೆ* (*The Golden Shell of the Shore*) |
-| Spanish | Español | *El Jardín de las Palabras* (*The Garden of Words*) |
-| French | Français | *L'Horloge des Nuages* (*The Clock of Clouds*) |
+| English | English | *The Lantern Maker's Song*, *The Boy Who Grew a Violin* |
+| Kannada | ಕನ್ನಡ | *ನಕ್ಷತ್ರಗಳ ದಾರಿ* (*The Path of Stars*), *ಮಳೆಬಿಲ್ಲು ಮತ್ತು ಕಾಗದದ ಹಡಗು* (*The Rainbow and the Paper Boat*) |
+| Hindi | हिन्दी | *चाँद और नन्ही नाव* (*The Moon and the Little Boat*), *बोलने वाला नीम का पेड़* (*The Whispering Neem Tree*) |
+| Telugu | తెలుగు | *వేణువు రహస్యం* (*The Secret of the Flute*), *నక్షత్రాల తోట* (*The Garden of Stars*) |
+| Tamil | தமிழ் | *மழைத் துளியின் பயணம்* (*Journey of a Raindrop*), *காலையின் முதல் பறவை* (*The First Bird of Morning*) |
+| Malayalam | മലയാളം | *കടൽക്കരയിലെ വിളക്ക്* (*The Lamp by the Sea*), *പൂമ്പാറ്റയുടെ സ്വപ്നം* (*The Butterfly's Dream*) |
+| Tulu | ತುಳು | *ಕಡಲ ತೀರದ ಸಿರಿಗತೆ* (*The Golden Shell of the Shore*), *ಮಲ್ಲಿಗೆದ ಮದಿಮೆ* (*The Jasmine's Gift*) |
+| Spanish | Español | *El Jardín de las Palabras* (*The Garden of Words*), *La Carta en el Viento* (*The Letter in the Wind*) |
+| French | Français | *L'Horloge des Nuages* (*The Clock of Clouds*), *Le Boulanger des Étoiles* (*The Baker of Stars*) |
 
 ## Features
 

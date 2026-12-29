@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#19213c"/>
+      <stop offset="48%" stop-color="#3c3a6e"/>
+      <stop offset="82%" stop-color="#d98c5f"/>
+      <stop offset="100%" stop-color="#472826"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#ffe7a3" stop-opacity="0.88"/>
+      <stop offset="48%" stop-color="#f2a65a" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3c3a6e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3c16d"/>
+      <stop offset="48%" stop-color="#c46c2b"/>
+      <stop offset="100%" stop-color="#692f17"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="300" cy="390" r="240" fill="url(#glow)"/>
+  <g fill="#fff6d4" opacity="0.85">
+    <circle cx="96" cy="112" r="2.1"/><circle cx="178" cy="76" r="1.6"/>
+    <circle cx="290" cy="92" r="2.4"/><circle cx="422" cy="84" r="1.9"/>
+    <circle cx="516" cy="146" r="2.2"/><circle cx="122" cy="214" r="1.5"/>
+    <circle cx="484" cy="240" r="1.8"/>
+  </g>
+  <!-- Flowing golden music ribbons -->
+  <g fill="none" stroke="#ffdf8a" stroke-linecap="round">
+    <path d="M90 520 C160 400 220 340 300 320 C390 295 450 220 515 165" stroke-width="3" opacity="0.7"/>
+    <path d="M120 570 C210 470 250 405 320 375 C405 340 465 280 540 215" stroke-width="2" opacity="0.5"/>
+    <path d="M75 450 C175 370 245 310 305 260 C355 215 415 190 480 120" stroke-width="1.8" opacity="0.45"/>
+  </g>
+  <!-- Music notes -->
+  <g fill="#fff2bf">
+    <circle cx="195" cy="378" r="7"/><rect x="200" y="344" width="3" height="35"/>
+    <path d="M203 344 Q218 338 220 356" fill="none" stroke="#fff2bf" stroke-width="3"/>
+    <circle cx="424" cy="238" r="7"/><rect x="429" y="204" width="3" height="35"/>
+    <circle cx="448" cy="230" r="6"/><rect x="452" y="198" width="3" height="32"/>
+    <line x1="430" y1="204" x2="454" y2="198" stroke="#fff2bf" stroke-width="4"/>
+  </g>
+  <!-- Hills -->
+  <path d="M0 640 Q150 580 300 620 T600 595 L600 800 L0 800 Z" fill="#2e1b24"/>
+  <path d="M0 690 Q200 645 360 685 T600 672 L600 800 L0 800 Z" fill="#1b0f17"/>
+  <!-- Tree trunk growing into Violin silhouette -->
+  <g transform="translate(300,455)">
+    <path d="M-24 235 Q-14 140 -10 85 L10 85 Q14 140 28 235 Z" fill="#4f2617"/>
+    <!-- Violin Body -->
+    <path d="M-64 80 C-94 54 -88 -2 -44 -20 C-26 -28 -26 -42 -42 -58 C-74 -86 -66 -140 -26 -156 C-12 -162 12 -162 26 -156 C66 -140 74 -86 42 -58 C26 -42 26 -28 44 -20 C88 -2 94 54 64 80 C44 96 -44 96 -64 80 Z" fill="url(#wood)" stroke="#ffe09e" stroke-width="2.5"/>
+    <!-- F-holes -->
+    <path d="M-26 12 C-34 26 -22 46 -32 58" fill="none" stroke="#36160a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M26 12 C34 26 22 46 32 58" fill="none" stroke="#36160a" stroke-width="4" stroke-linecap="round"/>
+    <!-- Strings & neck -->
+    <rect x="-7" y="-270" width="14" height="125" rx="4" fill="#421d10"/>
+    <rect x="-15" y="18" width="30" height="8" rx="3" fill="#ffdf91"/>
+    <g stroke="#fff5d4" stroke-width="1.2" opacity="0.88">
+      <line x1="-5" y1="-260" x2="-5" y2="70"/>
+      <line x1="-1.5" y1="-260" x2="-1.5" y2="70"/>
+      <line x1="2" y1="-260" x2="2" y2="70"/>
+      <line x1="5.5" y1="-260" x2="5.5" y2="70"/>
+    </g>
+    <!-- Glowing Golden Leaves Sprouting -->
+    <g fill="#f7ca62">
+      <ellipse cx="-68" cy="-160" rx="22" ry="10" transform="rotate(-32 -68 -160)"/>
+      <ellipse cx="70" cy="-152" rx="22" ry="10" transform="rotate(28 70 -152)"/>
+      <ellipse cx="-92" cy="-108" rx="18" ry="8" transform="rotate(-14 -92 -108)"/>
+      <ellipse cx="95" cy="-102" rx="18" ry="8" transform="rotate(16 95 -102)"/>
+      <ellipse cx="0" cy="-296" rx="16" ry="9" fill="#ffe599"/>
+    </g>
+    <g fill="#9ed9a4" opacity="0.85">
+      <ellipse cx="-42" cy="-205" rx="18" ry="8" transform="rotate(-48 -42 -205)"/>
+      <ellipse cx="44" cy="-200" rx="18" ry="8" transform="rotate(44 44 -200)"/>
+      <ellipse cx="-112" cy="-42" rx="16" ry="7" transform="rotate(-24 -112 -42)"/>
+      <ellipse cx="114" cy="-34" rx="16" ry="7" transform="rotate(22 114 -34)"/>
+    </g>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.22" stroke-width="10"/>
+</svg>

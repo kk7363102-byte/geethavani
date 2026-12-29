@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4978"/>
+      <stop offset="48%" stop-color="#538bb8"/>
+      <stop offset="80%" stop-color="#e3b68f"/>
+      <stop offset="100%" stop-color="#f2d6a7"/>
+    </linearGradient>
+    <linearGradient id="env" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff9eb"/>
+      <stop offset="100%" stop-color="#ebd4aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#sky)"/>
+  <!-- Swirling Wind Ribbons -->
+  <g fill="none" stroke="#fff8e0" stroke-linecap="round">
+    <path d="M-20 420 C120 340 220 460 360 360 C460 288 530 300 630 220" stroke-width="5" opacity="0.55"/>
+    <path d="M-30 500 C130 415 260 540 410 425 C500 355 560 360 630 300" stroke-width="3" opacity="0.38"/>
+    <path d="M-20 310 C110 250 180 320 310 245 C420 185 500 205 630 135" stroke-width="2.5" opacity="0.4"/>
+  </g>
+  <!-- Coastal Cliffs & White Village Houses -->
+  <path d="M0 600 Q150 538 290 592 T600 562 L600 800 L0 800 Z" fill="#945940"/>
+  <path d="M0 676 Q190 618 390 682 T600 658 L600 800 L0 800 Z" fill="#5e3326"/>
+  <!-- Tiny sunlit houses -->
+  <g fill="#fff2dc">
+    <rect x="86" y="546" width="38" height="36"/><polygon points="80,546 105,526 130,546" fill="#c9573a"/>
+    <rect x="132" y="558" width="34" height="30"/><polygon points="128,558 149,540 170,558" fill="#d96b45"/>
+    <rect x="442" y="540" width="44" height="38"/><polygon points="436,540 464,518 492,540" fill="#c9573a"/>
+  </g>
+  <!-- Floating Wax-Sealed Love Letter -->
+  <g transform="translate(302,340) rotate(-14)">
+    <rect x="-132" y="-86" width="264" height="172" rx="12" fill="url(#env)" stroke="#c7a570" stroke-width="3"/>
+    <!-- Envelope Flap lines -->
+    <polyline points="-130,-84 0,14 130,-84" fill="#f7ebd2" stroke="#c7a570" stroke-width="3"/>
+    <line x1="-130" y1="84" x2="-30" y2="-10" stroke="#c7a570" stroke-width="2" opacity="0.6"/>
+    <line x1="130" y1="84" x2="30" y2="-10" stroke="#c7a570" stroke-width="2" opacity="0.6"/>
+    <!-- Crimson Wax Seal -->
+    <circle cx="0" cy="14" r="26" fill="#a82a3b" stroke="#6e1622" stroke-width="3"/>
+    <circle cx="0" cy="14" r="18" fill="none" stroke="#ffbac2" stroke-width="1.5" opacity="0.7"/>
+    <path d="M0 4 l3 7 l7 1 l-5 5 l1 7 l-6-3 l-6 3 l1-7 l-5-5 l7-1z" fill="#ffe0a3"/>
+  </g>
+  <!-- Drifting autumn leaves & seagulls -->
+  <g fill="#f28852">
+    <ellipse cx="118" cy="240" rx="14" ry="6" transform="rotate(-32 118 240)"/>
+    <ellipse cx="476" cy="442" rx="16" ry="7" transform="rotate(24 476 442)"/>
+    <ellipse cx="212" cy="492" rx="12" ry="5" transform="rotate(-18 212 492)"/>
+  </g>
+  <g fill="none" stroke="#fffdf7" stroke-width="3" stroke-linecap="round">
+    <path d="M168 148 Q182 136 192 148 Q204 136 216 148"/>
+    <path d="M402 186 Q414 176 422 186 Q432 176 442 186"/>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.22" stroke-width="10"/>
+</svg>

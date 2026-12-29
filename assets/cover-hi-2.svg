@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c1d4a"/>
+      <stop offset="40%" stop-color="#874863"/>
+      <stop offset="76%" stop-color="#ea9a55"/>
+      <stop offset="100%" stop-color="#ffd585"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#fff9db" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ffca69" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ea9a55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a862"/>
+      <stop offset="100%" stop-color="#1e4d2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#sky)"/>
+  <circle cx="300" cy="480" r="220" fill="url(#sun)"/>
+  <circle cx="300" cy="485" r="76" fill="#fff2c2" opacity="0.9"/>
+  <!-- Soft village silhouettes -->
+  <path d="M0 578 L115 578 L115 542 L155 516 L195 542 L195 578 L420 578 L420 550 L460 520 L500 550 L500 578 L600 578 L600 800 L0 800 Z" fill="#4f2930"/>
+  <!-- Courtyard platform -->
+  <rect x="0" y="618" width="600" height="182" fill="#3a201f"/>
+  <rect x="140" y="608" width="320" height="22" rx="6" fill="#6b3e30"/>
+  <!-- Grand Neem Tree -->
+  <g>
+    <!-- Trunk & Roots -->
+    <path d="M254 612 C272 520 264 420 250 350 L352 350 C338 425 328 525 348 612 Z" fill="#3b2016"/>
+    <path d="M258 370 Q190 320 135 285" stroke="#3b2016" stroke-width="20" stroke-linecap="round" fill="none"/>
+    <path d="M342 365 Q410 310 470 278" stroke="#3b2016" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <!-- Lush Canopy -->
+    <g fill="url(#leaf)">
+      <circle cx="300" cy="215" r="128"/>
+      <circle cx="182" cy="252" r="96"/>
+      <circle cx="418" cy="256" r="94"/>
+      <circle cx="220" cy="158" r="78"/>
+      <circle cx="388" cy="162" r="82"/>
+      <circle cx="145" cy="316" r="64"/>
+      <circle cx="458" cy="316" r="64"/>
+    </g>
+    <!-- Sun-dappled golden leaf highlights -->
+    <g fill="#f5da78" opacity="0.52">
+      <circle cx="264" cy="148" r="34"/>
+      <circle cx="364" cy="176" r="28"/>
+      <circle cx="192" cy="222" r="24"/>
+      <circle cx="430" cy="242" r="22"/>
+    </g>
+  </g>
+  <!-- Glowing firefly wisps representing whispered wisdom -->
+  <g fill="#fff6c7">
+    <circle cx="182" cy="402" r="4.5"/><circle cx="222" cy="438" r="3.5"/>
+    <circle cx="390" cy="396" r="4.5"/><circle cx="426" cy="442" r="3.2"/>
+    <circle cx="144" cy="466" r="3"/><circle cx="468" cy="472" r="3.5"/>
+  </g>
+  <!-- Warm clay oil lamp beneath tree -->
+  <g transform="translate(300,596)">
+    <ellipse cx="0" cy="0" rx="22" ry="8" fill="#a8552f"/>
+    <path d="M-20 0 Q0 18 20 0 Z" fill="#7c371c"/>
+    <ellipse cx="0" cy="-16" rx="7" ry="12" fill="#ffe27a"/>
+    <ellipse cx="0" cy="-14" rx="4" ry="7" fill="#fffce3"/>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.22" stroke-width="10"/>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192f36"/>
+      <stop offset="48%" stop-color="#2c5957"/>
+      <stop offset="85%" stop-color="#5d8c68"/>
+      <stop offset="100%" stop-color="#1b3026"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#fffef0" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#f2e1a5" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#2c5957" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="300" cy="368" r="240" fill="url(#halo)"/>
+  <!-- Traditional Karavali banana leaves framing sides -->
+  <g fill="#1c4a39" opacity="0.88">
+    <path d="M0 180 C110 210 175 290 120 440 C65 390 18 320 0 260 Z"/>
+    <path d="M600 180 C490 210 425 290 480 440 C535 390 582 320 600 260 Z"/>
+    <path d="M0 540 C130 560 190 640 165 800 L0 800 Z"/>
+    <path d="M600 540 C470 560 410 640 435 800 L600 800 Z"/>
+  </g>
+  <!-- Hanging garland curve (Udupi Mallige style) -->
+  <g fill="#fffdf5" stroke="#d9e0c3" stroke-width="1.5">
+    <circle cx="90" cy="120" r="14"/><circle cx="118" cy="150" r="15"/><circle cx="152" cy="176" r="16"/>
+    <circle cx="192" cy="196" r="16"/><circle cx="236" cy="208" r="16"/><circle cx="280" cy="214" r="16"/>
+    <circle cx="324" cy="214" r="16"/><circle cx="368" cy="208" r="16"/><circle cx="412" cy="196" r="16"/>
+    <circle cx="452" cy="176" r="16"/><circle cx="486" cy="150" r="15"/><circle cx="514" cy="120" r="14"/>
+  </g>
+  <!-- Giant Luminous Jasmine Blossom Centerpiece -->
+  <g transform="translate(300,418)">
+    <!-- Soft outer green calyx -->
+    <g fill="#428252">
+      <ellipse cx="0" cy="-98" rx="18" ry="44" transform="rotate(24)"/>
+      <ellipse cx="0" cy="-98" rx="18" ry="44" transform="rotate(96)"/>
+      <ellipse cx="0" cy="-98" rx="18" ry="44" transform="rotate(168)"/>
+      <ellipse cx="0" cy="-98" rx="18" ry="44" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-98" rx="18" ry="44" transform="rotate(312)"/>
+    </g>
+    <!-- Ivory Jasmine Petals -->
+    <g fill="#fffef7" stroke="#e6dec3" stroke-width="2">
+      <ellipse cx="0" cy="-84" rx="34" ry="74" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-84" rx="34" ry="74" transform="rotate(51.4)"/>
+      <ellipse cx="0" cy="-84" rx="34" ry="74" transform="rotate(102.8)"/>
+      <ellipse cx="0" cy="-84" rx="34" ry="74" transform="rotate(154.2)"/>
+      <ellipse cx="0" cy="-84" rx="34" ry="74" transform="rotate(205.6)"/>
+      <ellipse cx="0" cy="-84" rx="34" ry="74" transform="rotate(257)"/>
+      <ellipse cx="0" cy="-84" rx="34" ry="74" transform="rotate(308.4)"/>
+    </g>
+    <!-- Inner golden heart -->
+    <circle cx="0" cy="0" r="28" fill="#f7cb5e"/>
+    <circle cx="0" cy="0" r="15" fill="#fff5bf"/>
+  </g>
+  <!-- Brass lamp base silhouette below -->
+  <g transform="translate(300,662)">
+    <rect x="-48" y="42" width="96" height="14" rx="6" fill="#d9a13b"/>
+    <path d="M-12 42 L-8 -28 L8 -28 L12 42 Z" fill="#c98e2c"/>
+    <ellipse cx="0" cy="-28" rx="36" ry="12" fill="#f5cc69"/>
+    <ellipse cx="0" cy="-54" rx="10" ry="18" fill="#ffe78a"/>
+    <ellipse cx="0" cy="-52" rx="5" ry="10" fill="#fffef0"/>
+  </g>
+  <!-- Fragrance sparkles -->
+  <g fill="#fff9db">
+    <circle cx="195" cy="308" r="4"/><circle cx="408" cy="298" r="3.5"/>
+    <circle cx="176" cy="528" r="3"/><circle cx="430" cy="542" r="4"/>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.22" stroke-width="10"/>
+</svg>

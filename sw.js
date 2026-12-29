@@ -3,7 +3,7 @@
    Caches the full multi-language storybook library for offline reading.
    ============================================================================ */
 
-const CACHE_NAME = "geethavani-v1";
+const CACHE_NAME = "geethavani-v2";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -24,7 +24,16 @@ const PRECACHE_ASSETS = [
   "./assets/cover-ml.svg",
   "./assets/cover-tcy.svg",
   "./assets/cover-es.svg",
-  "./assets/cover-fr.jpg"
+  "./assets/cover-fr.jpg",
+  "./assets/cover-en-2.svg",
+  "./assets/cover-kn-2.svg",
+  "./assets/cover-hi-2.svg",
+  "./assets/cover-te-2.svg",
+  "./assets/cover-ta-2.svg",
+  "./assets/cover-ml-2.svg",
+  "./assets/cover-tcy-2.svg",
+  "./assets/cover-es-2.svg",
+  "./assets/cover-fr-2.svg"
 ];
 
 self.addEventListener("install", (event) => {

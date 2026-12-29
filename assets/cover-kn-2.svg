@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3376a8"/>
+      <stop offset="45%" stop-color="#76bad6"/>
+      <stop offset="82%" stop-color="#d7f0eb"/>
+      <stop offset="100%" stop-color="#ffecc2"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ba0b8"/>
+      <stop offset="55%" stop-color="#286785"/>
+      <stop offset="100%" stop-color="#143852"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffef7"/>
+      <stop offset="60%" stop-color="#f5e9ce"/>
+      <stop offset="100%" stop-color="#dec79b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#sky)"/>
+  <!-- Rainbow Arc -->
+  <g fill="none" stroke-width="14" opacity="0.62">
+    <path d="M-20 470 A320 320 0 0 1 620 470" stroke="#e95e6a"/>
+    <path d="M-6 470 A306 306 0 0 1 606 470" stroke="#f59a42"/>
+    <path d="M8 470 A292 292 0 0 1 592 470" stroke="#fae06b"/>
+    <path d="M22 470 A278 278 0 0 1 578 470" stroke="#62c47d"/>
+    <path d="M36 470 A264 264 0 0 1 564 470" stroke="#4d9be6"/>
+    <path d="M50 470 A250 250 0 0 1 550 470" stroke="#8d6cd6"/>
+  </g>
+  <!-- Sun glow -->
+  <circle cx="300" cy="400" r="95" fill="#fff7d4" opacity="0.45"/>
+  <circle cx="300" cy="405" r="46" fill="#fffbe8" opacity="0.92"/>
+  <!-- Soft clouds -->
+  <g fill="#fffdf6" opacity="0.88">
+    <circle cx="110" cy="210" r="42"/><circle cx="152" cy="195" r="52"/><circle cx="198" cy="214" r="36"/>
+    <circle cx="420" cy="160" r="38"/><circle cx="465" cy="148" r="48"/><circle cx="510" cy="166" r="34"/>
+  </g>
+  <!-- Green distant hills -->
+  <path d="M0 448 Q160 398 310 440 T600 422 L600 480 L0 480 Z" fill="#4f997a"/>
+  <!-- Stream -->
+  <rect y="468" width="600" height="332" fill="url(#water)"/>
+  <!-- Rainbow reflection ripples -->
+  <g fill="none" stroke-width="5" opacity="0.32">
+    <path d="M90 520 Q300 508 510 520" stroke="#ffdf7a"/>
+    <path d="M120 562 Q300 550 480 562" stroke="#9be6b2"/>
+    <path d="M70 618 Q300 602 530 618" stroke="#9bc8ff"/>
+    <path d="M110 688 Q300 672 490 688" stroke="#ffab9e"/>
+  </g>
+  <!-- Origami Paper Boat -->
+  <g transform="translate(300,582)">
+    <ellipse cx="0" cy="58" rx="135" ry="22" fill="#0d2638" opacity="0.38"/>
+    <!-- Back Sail Peak -->
+    <polygon points="0,-138 -78,24 78,24" fill="#fffaf0" stroke="#d5be95" stroke-width="2"/>
+    <!-- Left fold -->
+    <polygon points="-136,-6 0,56 -48,14" fill="#efe2c4"/>
+    <!-- Right fold -->
+    <polygon points="136,-6 0,56 48,14" fill="#e6d3ad"/>
+    <!-- Main hull -->
+    <polygon points="-136,-6 136,-6 92,58 -92,58" fill="url(#paper)" stroke="#cbb181" stroke-width="2"/>
+    <line x1="0" y1="-138" x2="0" y2="58" stroke="#d3b98e" stroke-width="2" opacity="0.6"/>
+  </g>
+  <!-- Floating lotus petals -->
+  <g fill="#ff9fb8">
+    <ellipse cx="145" cy="692" rx="16" ry="7" transform="rotate(-12 145 692)"/>
+    <ellipse cx="458" cy="660" rx="18" ry="8" transform="rotate(14 458 660)"/>
+    <ellipse cx="496" cy="722" rx="12" ry="5" transform="rotate(-8 496 722)"/>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.24" stroke-width="10"/>
+</svg>

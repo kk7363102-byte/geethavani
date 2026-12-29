@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101538"/>
+      <stop offset="48%" stop-color="#222a61"/>
+      <stop offset="100%" stop-color="#3c345e"/>
+    </linearGradient>
+    <radialGradient id="windowGlow" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#ffeaad" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#f2a84b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#222a61" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="croissant" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe7a3"/>
+      <stop offset="50%" stop-color="#e39d42"/>
+      <stop offset="100%" stop-color="#9c551a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Starry sky -->
+  <g fill="#fff6d4">
+    <circle cx="80" cy="92" r="2.2"/><circle cx="156" cy="148" r="1.8"/><circle cx="238" cy="74" r="2.4"/>
+    <circle cx="356" cy="90" r="2"/><circle cx="448" cy="138" r="2.6"/><circle cx="526" cy="84" r="2"/>
+    <circle cx="114" cy="240" r="1.6"/><circle cx="496" cy="252" r="1.9"/>
+  </g>
+  <circle cx="300" cy="520" r="260" fill="url(#windowGlow)"/>
+  <!-- Floating Star-Bread & Golden Croissant Moon -->
+  <g transform="translate(300,265)">
+    <path d="M-92 10 C-74 -72 74 -72 92 10 C56 -24 -56 -24 -92 10 Z" fill="url(#croissant)" stroke="#fff0c4" stroke-width="2.5"/>
+    <path d="M-40 -36 Q-32 -8 -36 4" fill="none" stroke="#a65b1c" stroke-width="3" opacity="0.65"/>
+    <path d="M0 -48 Q2 -16 0 0" fill="none" stroke="#a65b1c" stroke-width="3" opacity="0.65"/>
+    <path d="M40 -36 Q32 -8 36 4" fill="none" stroke="#a65b1c" stroke-width="3" opacity="0.65"/>
+  </g>
+  <!-- Rising Golden Star Loaves / Sparkles -->
+  <g fill="#fff4bf">
+    <path d="M168 358 l5 14 l14 5 l-14 5 l-5 14 l-5-14 l-14-5 l14-5z"/>
+    <path d="M432 336 l6 16 l16 6 l-16 6 l-6 16 l-6-16 l-16-6 l16-6z"/>
+    <path d="M292 380 l4 12 l12 4 l-12 4 l-4 12 l-4-12 l-12-4 l12-4z"/>
+  </g>
+  <!-- Cozy Parisian Bakery Storefront -->
+  <rect x="66" y="458" width="468" height="342" fill="#291f38"/>
+  <!-- Striped Awning -->
+  <path d="M52 458 L548 458 L566 516 L34 516 Z" fill="#9c2f4b"/>
+  <g fill="#fff4e0" opacity="0.9">
+    <polygon points="104,458 148,458 140,516 90,516"/>
+    <polygon points="200,458 244,458 240,516 192,516"/>
+    <polygon points="296,458 340,458 340,516 292,516"/>
+    <polygon points="392,458 436,458 442,516 394,516"/>
+    <polygon points="488,458 532,458 544,516 496,516"/>
+  </g>
+  <!-- Warm Glowing Bakery Windows & Door -->
+  <rect x="98" y="546" width="212" height="148" rx="10" fill="#ffd985" stroke="#61372a" stroke-width="8"/>
+  <line x1="204" y1="546" x2="204" y2="694" stroke="#61372a" stroke-width="6"/>
+  <line x1="98" y1="620" x2="310" y2="620" stroke="#61372a" stroke-width="6"/>
+  <!-- Pastry tray silhouettes inside window -->
+  <g fill="#c97d2e">
+    <ellipse cx="145" cy="672" rx="22" ry="10"/><ellipse cx="255" cy="672" rx="24" ry="10"/>
+    <circle cx="150" cy="602" r="10"/><circle cx="176" cy="604" r="9"/><circle cx="255" cy="602" r="11"/>
+  </g>
+  <!-- Bakery Door -->
+  <rect x="352" y="546" width="142" height="254" rx="10" fill="#592836" stroke="#3b1822" stroke-width="6"/>
+  <rect x="374" y="572" width="98" height="106" rx="8" fill="#ffe094"/>
+  <circle cx="468" cy="702" r="7" fill="#ffd369"/>
+  <!-- Cobblestone street -->
+  <rect x="0" y="758" width="600" height="42" fill="#171124"/>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.22" stroke-width="10"/>
+</svg>

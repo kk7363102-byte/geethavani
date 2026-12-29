@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#194d54"/>
+      <stop offset="48%" stop-color="#388573"/>
+      <stop offset="85%" stop-color="#b5d696"/>
+      <stop offset="100%" stop-color="#f2e6b8"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#ffde8a" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#388573" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wingA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffdd7a"/>
+      <stop offset="55%" stop-color="#f07e4f"/>
+      <stop offset="100%" stop-color="#8c2d5e"/>
+    </linearGradient>
+    <linearGradient id="wingB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7fe3f0"/>
+      <stop offset="55%" stop-color="#3b8cc4"/>
+      <stop offset="100%" stop-color="#3d3880"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="300" cy="240" r="240" fill="url(#sun)"/>
+  <!-- Floating sunlit pollen -->
+  <g fill="#fff8d4" opacity="0.72">
+    <circle cx="110" cy="180" r="4"/><circle cx="180" cy="130" r="3"/><circle cx="445" cy="150" r="4.5"/>
+    <circle cx="496" cy="220" r="3"/><circle cx="148" cy="495" r="3.5"/><circle cx="478" cy="480" r="4"/>
+  </g>
+  <!-- Lush meadow flowers below -->
+  <path d="M0 640 Q150 580 300 630 T600 598 L600 800 L0 800 Z" fill="#1e5947"/>
+  <path d="M0 700 Q200 650 380 702 T600 680 L600 800 L0 800 Z" fill="#133d32"/>
+  <g>
+    <circle cx="115" cy="656" r="22" fill="#ff9eb8"/><circle cx="115" cy="656" r="8" fill="#ffe07d"/>
+    <circle cx="220" cy="686" r="18" fill="#ffe07d"/><circle cx="220" cy="686" r="7" fill="#d97536"/>
+    <circle cx="385" cy="662" r="24" fill="#c9b0ff"/><circle cx="385" cy="662" r="9" fill="#fff09e"/>
+    <circle cx="492" cy="692" r="20" fill="#ff8f8f"/><circle cx="492" cy="692" r="8" fill="#fff3b8"/>
+  </g>
+  <!-- Giant Dream Butterfly -->
+  <g transform="translate(300,368)">
+    <!-- Top Wings -->
+    <path d="M-8 -10 C-68 -138 -205 -154 -202 -54 C-200 18 -116 32 -12 8 Z" fill="url(#wingA)" stroke="#fff2c9" stroke-width="3"/>
+    <path d="M8 -10 C68 -138 205 -154 202 -54 C200 18 116 32 12 8 Z" fill="url(#wingA)" stroke="#fff2c9" stroke-width="3"/>
+    <!-- Bottom Wings -->
+    <path d="M-8 10 C-94 26 -152 104 -116 154 C-80 202 -20 132 -6 36 Z" fill="url(#wingB)" stroke="#e6f9ff" stroke-width="2.5"/>
+    <path d="M8 10 C94 26 152 104 116 154 C80 202 20 132 6 36 Z" fill="url(#wingB)" stroke="#e6f9ff" stroke-width="2.5"/>
+    <!-- Wing Jewel Patterns -->
+    <circle cx="-116" cy="-58" r="22" fill="#fff3c4" opacity="0.72"/>
+    <circle cx="116" cy="-58" r="22" fill="#fff3c4" opacity="0.72"/>
+    <circle cx="-158" cy="-30" r="10" fill="#ffda8f" opacity="0.8"/>
+    <circle cx="158" cy="-30" r="10" fill="#ffda8f" opacity="0.8"/>
+    <circle cx="-72" cy="108" r="14" fill="#fff8d6" opacity="0.78"/>
+    <circle cx="72" cy="108" r="14" fill="#fff8d6" opacity="0.78"/>
+    <!-- Body & Antennae -->
+    <ellipse cx="0" cy="16" rx="10" ry="52" fill="#23192d"/>
+    <circle cx="0" cy="-38" r="10" fill="#23192d"/>
+    <path d="M-4 -46 Q-24 -88 -42 -96" fill="none" stroke="#23192d" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M4 -46 Q24 -88 42 -96" fill="none" stroke="#23192d" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="-42" cy="-96" r="4.5" fill="#ffe694"/>
+    <circle cx="42" cy="-96" r="4.5" fill="#ffe694"/>
+  </g>
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.22" stroke-width="10"/>
+</svg>
