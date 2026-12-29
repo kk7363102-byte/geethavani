@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1633"/>
+      <stop offset="42%" stop-color="#14324d"/>
+      <stop offset="78%" stop-color="#1c4a55"/>
+      <stop offset="100%" stop-color="#0f282e"/>
+    </linearGradient>
+    <radialGradient id="milkyway" cx="52%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#ffefb5" stop-opacity="0.65"/>
+      <stop offset="30%" stop-color="#7fd8d6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0d1633" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#ffd570" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffd570" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pathGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff0a6" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#e8b84c" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#72c7ba" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="firefly" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8bf" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#ffd154" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffd154" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#193b47"/>
+      <stop offset="100%" stop-color="#0c2029"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#123033"/>
+      <stop offset="100%" stop-color="#07191d"/>
+    </linearGradient>
+    <linearGradient id="temple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c464"/>
+      <stop offset="100%" stop-color="#694624"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Twilight Forest Sky -->
+  <rect width="600" height="800" fill="url(#sky)"/>
+  <ellipse cx="300" cy="210" rx="340" ry="210" fill="url(#milkyway)" transform="rotate(-18 300 210)"/>
+
+  <!-- Stars -->
+  <g fill="#fff8d6">
+    <circle cx="72" cy="84" r="2.2" opacity="0.9"/><circle cx="132" cy="148" r="1.4" opacity="0.7"/>
+    <circle cx="195" cy="70" r="2" opacity="0.85"/><circle cx="242" cy="122" r="1.6" opacity="0.9"/>
+    <circle cx="318" cy="54" r="2.4" opacity="0.95"/><circle cx="390" cy="108" r="1.8" opacity="0.8"/>
+    <circle cx="465" cy="64" r="2.1" opacity="0.9"/><circle cx="526" cy="142" r="1.5" opacity="0.75"/>
+    <circle cx="96" cy="224" r="1.4" opacity="0.65"/><circle cx="164" cy="202" r="2.2" opacity="0.85"/>
+    <circle cx="428" cy="186" r="1.9" opacity="0.8"/><circle cx="540" cy="238" r="2.2" opacity="0.85"/>
+    <circle cx="272" cy="176" r="1.5" opacity="0.7"/><circle cx="348" cy="154" r="2.3" opacity="0.95"/>
+    <circle cx="212" cy="264" r="1.3" opacity="0.7"/><circle cx="484" cy="272" r="1.5" opacity="0.6"/>
+  </g>
+  <!-- Four-point star sparkles -->
+  <g fill="#fff7d0" opacity="0.9">
+    <path d="M180 112 l3 9 l9 3 l-9 3 l-3 9 l-3-9 l-9-3 l9-3z"/>
+    <path d="M448 118 l2.5 7.5 l7.5 2.5 l-7.5 2.5 l-2.5 7.5 l-2.5-7.5 l-7.5-2.5 l7.5-2.5z"/>
+    <path d="M306 94 l3.5 11 l11 3.5 l-11 3.5 l-3.5 11 l-3.5-11 l-11-3.5 l11-3.5z"/>
+  </g>
+
+  <!-- Glowing Moon -->
+  <circle cx="300" cy="252" r="120" fill="url(#moonGlow)"/>
+  <circle cx="300" cy="252" r="46" fill="#fff6d0" opacity="0.96"/>
+
+  <!-- Distant Western Ghats Hills -->
+  <path d="M0 430 Q120 350 250 400 T510 380 T600 415 L600 800 L0 800 Z" fill="#183e4a" opacity="0.92"/>
+  <path d="M0 475 Q170 390 315 450 T600 440 L600 800 L0 800 Z" fill="url(#hill1)"/>
+
+  <!-- Distant glowing hilltop temple silhouette -->
+  <g transform="translate(274,368)">
+    <ellipse cx="26" cy="54" rx="46" ry="22" fill="#ffd973" opacity="0.32" filter="url(#softGlow)"/>
+    <polygon points="10,48 42,48 36,22 16,22" fill="url(#temple)"/>
+    <polygon points="15,22 37,22 31,8 21,8" fill="url(#temple)"/>
+    <circle cx="26" cy="5" r="4" fill="#fff0a6"/>
+    <rect x="21" y="34" width="10" height="14" rx="4" fill="#fff5bf"/>
+  </g>
+
+  <!-- Misty ribbon -->
+  <path d="M0 492 Q150 468 300 495 T600 480 L600 545 Q420 515 260 540 T0 520 Z" fill="#7fd0c7" opacity="0.16"/>
+
+  <!-- Foreground Forest Valley -->
+  <path d="M0 545 Q180 488 305 538 T600 515 L600 800 L0 800 Z" fill="url(#hill2)"/>
+
+  <!-- Glowing Winding Star Path -->
+  <path d="M300 422 C288 468 340 492 292 536 C228 594 358 625 276 694 C216 742 204 776 184 800 L432 800 C376 742 406 672 342 608 C294 560 368 506 312 456 C304 446 306 432 304 422 Z" fill="url(#pathGlow)" filter="url(#softGlow)" opacity="0.88"/>
+  <path d="M300 428 C292 470 334 494 296 538 C242 596 346 628 286 696 C244 744 252 778 242 800 L376 800 C340 742 368 674 326 610 C288 558 352 504 308 456 Z" fill="#fff6cb" opacity="0.65"/>
+
+  <!-- Banyan Tree Silhouettes Left & Right -->
+  <g fill="#06161a">
+    <path d="M0 240 C95 260 155 340 112 440 C138 456 128 525 148 560 L124 800 L0 800 Z"/>
+    <path d="M0 190 Q110 155 215 245 Q175 295 140 315 Q90 345 0 325 Z"/>
+    <path d="M88 308 Q96 420 82 560" stroke="#06161a" stroke-width="6" fill="none"/>
+    <path d="M126 300 Q138 410 120 530" stroke="#06161a" stroke-width="4" fill="none"/>
+    <path d="M600 220 C510 260 468 350 492 460 C470 490 482 545 466 595 L488 800 L600 800 Z"/>
+    <path d="M600 170 Q490 148 395 236 Q430 288 470 318 Q530 345 600 325 Z"/>
+    <path d="M498 308 Q488 425 502 565" stroke="#06161a" stroke-width="5" fill="none"/>
+  </g>
+
+  <!-- Floating Fireflies -->
+  <g>
+    <circle cx="215" cy="540" r="20" fill="url(#firefly)"/><circle cx="215" cy="540" r="3" fill="#fff"/>
+    <circle cx="388" cy="512" r="22" fill="url(#firefly)"/><circle cx="388" cy="512" r="3.2" fill="#fff"/>
+    <circle cx="246" cy="640" r="24" fill="url(#firefly)"/><circle cx="246" cy="640" r="3.5" fill="#fff"/>
+    <circle cx="364" cy="662" r="18" fill="url(#firefly)"/><circle cx="364" cy="662" r="2.8" fill="#fff"/>
+    <circle cx="176" cy="456" r="16" fill="url(#firefly)"/><circle cx="176" cy="456" r="2.5" fill="#fff"/>
+    <circle cx="424" cy="422" r="19" fill="url(#firefly)"/><circle cx="424" cy="422" r="3" fill="#fff"/>
+    <circle cx="318" cy="580" r="17" fill="url(#firefly)"/><circle cx="318" cy="580" r="2.5" fill="#fff"/>
+    <circle cx="152" cy="705" r="21" fill="url(#firefly)"/><circle cx="152" cy="705" r="3" fill="#fff"/>
+    <circle cx="445" cy="712" r="18" fill="url(#firefly)"/><circle cx="445" cy="712" r="2.8" fill="#fff"/>
+  </g>
+
+  <!-- Blue Bird Silhouette -->
+  <g transform="translate(262,578) scale(0.95)">
+    <ellipse cx="0" cy="0" rx="14" ry="8" fill="#52c6e8"/>
+    <path d="M-8 -2 Q-26 -24 -36 -8 Q-20 -2 -10 4 Z" fill="#89e3ff"/>
+    <path d="M8 -4 Q20 -18 28 -4 Q16 -2 10 2 Z" fill="#3da4cf"/>
+    <circle cx="11" cy="-3" r="2" fill="#0d1633"/>
+  </g>
+
+  <!-- Soft Vignette -->
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.18" stroke-width="10"/>
+</svg>

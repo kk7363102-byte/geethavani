@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="mlSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1533"/>
+      <stop offset="48%" stop-color="#153257"/>
+      <stop offset="100%" stop-color="#1c4e6b"/>
+    </linearGradient>
+    <linearGradient id="mlSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#165678"/>
+      <stop offset="48%" stop-color="#0f3c5c"/>
+      <stop offset="100%" stop-color="#071e30"/>
+    </linearGradient>
+    <radialGradient id="lampHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4bf" stop-opacity="0.98"/>
+      <stop offset="30%" stop-color="#ffbb47" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#ffaa33" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moonBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4d1" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#84d2e8" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="blurSoft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="480" fill="url(#mlSky)"/>
+  <!-- Stars -->
+  <g fill="#fff8dc">
+    <circle cx="80" cy="70" r="2"/><circle cx="152" cy="118" r="1.6"/>
+    <circle cx="240" cy="60" r="1.8"/><circle cx="332" cy="96" r="2.2"/>
+    <circle cx="440" cy="54" r="1.7"/><circle cx="520" cy="112" r="2.1"/>
+    <circle cx="66" cy="195" r="1.4"/><circle cx="204" cy="184" r="1.5"/>
+    <circle cx="496" cy="215" r="1.8"/><circle cx="390" cy="158" r="1.4"/>
+  </g>
+  <!-- Moon -->
+  <circle cx="432" cy="166" r="88" fill="#fff2cc" opacity="0.16" filter="url(#blurSoft)"/>
+  <circle cx="432" cy="166" r="42" fill="#fff6d6"/>
+  <!-- Soft sea clouds -->
+  <ellipse cx="180" cy="240" rx="120" ry="22" fill="#29527d" opacity="0.45"/>
+  <ellipse cx="470" cy="295" rx="115" ry="20" fill="#2d6387" opacity="0.38"/>
+
+  <!-- Malabar Sea -->
+  <rect y="468" width="600" height="332" fill="url(#mlSea)"/>
+  <!-- Moon shimmer reflection -->
+  <g fill="#ffeeb5" opacity="0.42">
+    <rect x="380" y="486" width="104" height="5" rx="3"/>
+    <rect x="398" y="504" width="76" height="4" rx="2"/>
+    <rect x="372" y="524" width="124" height="5" rx="3"/>
+    <rect x="404" y="546" width="68" height="4" rx="2"/>
+    <rect x="386" y="570" width="98" height="4" rx="2"/>
+    <rect x="412" y="596" width="54" height="3" rx="2"/>
+  </g>
+
+  <!-- Gentle Turquoise Wave Crests -->
+  <g fill="none" stroke="#62c3d6" stroke-opacity="0.28" stroke-width="3">
+    <path d="M0 532 Q150 518 300 534 T600 526"/>
+    <path d="M0 598 Q180 582 360 600 T600 590"/>
+    <path d="M0 676 Q140 658 290 678 T600 668"/>
+  </g>
+
+  <!-- Wooden Fishing Boat on Horizon -->
+  <g transform="translate(362,504)">
+    <path d="M0 10 Q42 36 92 8 L78 -2 Q40 10 12 -2 Z" fill="#0c1c29"/>
+    <line x1="46" y1="-28" x2="46" y2="8" stroke="#0c1c29" stroke-width="3"/>
+    <path d="M46 -26 L80 2 L46 4 Z" fill="#dce7f2" opacity="0.72"/>
+  </g>
+
+  <!-- Rocky Coast Cliff Left -->
+  <path d="M0 448 C82 436 142 465 182 518 C222 572 260 618 310 668 L368 800 L0 800 Z" fill="#10212d"/>
+  <path d="M0 495 C72 482 128 506 164 562 C198 616 218 684 265 800 L0 800 Z" fill="#08141e"/>
+
+  <!-- Warm Amber Lamp Beam Sweeping Across Water -->
+  <polygon points="154,398 528,608 424,740 144,412" fill="url(#lampHalo)" opacity="0.34"/>
+
+  <!-- Malabar Wooden Lighthouse Cottage -->
+  <g transform="translate(44,332)">
+    <!-- Roof -->
+    <polygon points="-14,76 72,22 158,76" fill="#4f291d"/>
+    <polygon points="-14,76 72,22 158,76 148,84 72,36 -6,84" fill="#6b3724"/>
+    <!-- Walls -->
+    <rect x="10" y="76" width="124" height="106" fill="#2c2429"/>
+    <rect x="10" y="76" width="124" height="14" fill="#423338"/>
+    <!-- Veranda posts -->
+    <rect x="16" y="88" width="8" height="94" fill="#1a1418"/>
+    <rect x="118" y="88" width="8" height="94" fill="#1a1418"/>
+    <!-- Warm Glowing Window -->
+    <rect x="40" y="102" width="38" height="40" rx="4" fill="#ffd26a"/>
+    <line x1="59" y1="102" x2="59" y2="142" stroke="#523522" stroke-width="3"/>
+    <line x1="40" y1="122" x2="78" y2="122" stroke="#523522" stroke-width="3"/>
+    <!-- Hanging Brass Lamp -->
+    <circle cx="110" cy="70" r="64" fill="url(#lampHalo)"/>
+    <line x1="110" y1="54" x2="110" y2="66" stroke="#c89238" stroke-width="3"/>
+    <rect x="102" y="66" width="16" height="22" rx="6" fill="#fff3b5"/>
+    <ellipse cx="110" cy="76" rx="5" ry="7" fill="#ff9e22"/>
+  </g>
+
+  <!-- Lamp reflection dancing on water -->
+  <g fill="#ffc757" opacity="0.52">
+    <rect x="242" y="544" width="68" height="5" rx="3"/>
+    <rect x="268" y="566" width="90" height="5" rx="3"/>
+    <rect x="296" y="592" width="114" height="6" rx="3"/>
+    <rect x="330" y="622" width="86" height="5" rx="3"/>
+    <rect x="355" y="654" width="102" height="5" rx="3"/>
+  </g>
+
+  <!-- Swaying Coconut Palms -->
+  <g fill="#07131a">
+    <path d="M56 540 C38 415 58 286 112 198 L124 204 C76 296 60 412 78 540 Z"/>
+    <path d="M116 202 Q62 152 4 176 Q58 186 112 212 Z"/>
+    <path d="M116 202 Q104 126 62 96 Q92 146 112 204 Z"/>
+    <path d="M116 202 Q168 134 236 144 Q182 164 122 208 Z"/>
+    <path d="M116 202 Q196 184 252 224 Q188 214 122 210 Z"/>
+    <path d="M116 202 Q144 246 156 300 Q128 258 112 210 Z"/>
+    <path d="M116 202 Q58 226 16 270 Q64 244 114 212 Z"/>
+  </g>
+
+  <g fill="#051018">
+    <path d="M548 800 C542 645 508 492 478 362 L492 358 C524 492 560 644 568 800 Z"/>
+    <path d="M484 362 Q430 318 378 338 Q428 344 480 370 Z"/>
+    <path d="M484 362 Q478 292 436 266 Q464 312 480 364 Z"/>
+    <path d="M484 362 Q536 300 598 310 Q546 332 490 368 Z"/>
+    <path d="M484 362 Q546 358 600 392 Q542 382 490 370 Z"/>
+  </g>
+
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.18" stroke-width="10"/>
+</svg>

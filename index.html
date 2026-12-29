@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEETHAVANI — Multi-Language Storybook Reader</title>
+  <meta name="description" content="GEETHAVANI is a serene multi-language storybook reader app. Read illustrated stories in English, Kannada, Hindi, Telugu, Tamil, Malayalam, Tulu, Spanish, and French. Designed and Developed by Koushik Shetty." />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1b1438" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="GEETHAVANI" />
+
+  <!-- Editorial & Multi-Script Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" id="brandHomeLink" aria-label="GEETHAVANI Home">
+        <div class="brand-logo-wrap">
+          <img src="assets/logo.jpg" alt="GEETHAVANI Logo" class="brand-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">GEETHAVANI</span>
+          <span class="brand-tagline">Multi-Language Storybook Library</span>
+        </div>
+      </a>
+
+      <div class="header-search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search stories, languages, genres..."
+          autocomplete="off"
+          aria-label="Search stories"
+        />
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="favoritesToggleBtn" title="Show Favorites" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M12 20.4s-7.2-4.6-9.4-8.8C.9 8.3 2.8 4.8 6.4 4.8c2 0 3.7 1.1 4.6 2.7h2c.9-1.6 2.6-2.7 4.6-2.7 3.6 0 5.5 3.5 3.8 6.8-2.2 4.2-9.4 8.8-9.4 8.8z"/>
+          </svg>
+          <span class="btn-label">Favorites</span>
+          <span class="badge-count" id="favoritesCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="installAppBtn" title="Install GEETHAVANI App">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3v12"/>
+            <path d="M7 10l5 5 5-5"/>
+            <path d="M4 19h16"/>
+          </svg>
+          <span class="btn-label">Install App</span>
+        </button>
+
+        <button class="primary-pill-btn" id="addStoryBtn" title="Add your own story">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+          <span class="btn-label">Add Story</span>
+        </button>
+
+        <button class="theme-toggle-btn" id="appThemeBtn" title="Switch Library Theme" aria-label="Switch Light or Dark Theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.7 6.7 0 0 0 9.8 9.8z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+            <circle cx="12" cy="12" r="4.5"></circle>
+            <path d="M12 2.5v2.5M12 19v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12H5M19 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Showcase -->
+    <section class="hero">
+      <div class="hero-ambient hero-ambient-left" aria-hidden="true"></div>
+      <div class="hero-ambient hero-ambient-right" aria-hidden="true"></div>
+      <div class="hero-stars" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-logo-stage">
+          <div class="hero-logo-aura"></div>
+          <img src="assets/logo.jpg" alt="GEETHAVANI Royal Emblem" class="hero-logo-img" />
+        </div>
+
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="ornament-dot"></span>
+            <span>ONE SANCTUARY · MANY VOICES</span>
+            <span class="ornament-dot"></span>
+          </div>
+          <h1 class="hero-title">GEETHAVANI</h1>
+          <p class="hero-subtitle">
+            Discover timeless illustrated storybooks across <strong>English, ಕನ್ನಡ, हिन्दी, తెలుగు, தமிழ், മലയാളം, ತುಳು, Español &amp; Français</strong> — with parallel English translation, voice narration, and a serene reading experience.
+          </p>
+
+          <div class="hero-cta-row">
+            <button class="hero-btn-gold" id="heroStartReadingBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11a2 2 0 0 1 2 2v14.5a1.5 1.5 0 0 0-1.5-1.5H4.5A2.5 2.5 0 0 0 2 20.5z"/>
+                <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13a2 2 0 0 0-2 2v14.5a1.5 1.5 0 0 1 1.5-1.5h7A2.5 2.5 0 0 1 22 20.5z"/>
+              </svg>
+              <span>Start Reading</span>
+            </button>
+            <a href="#librarySection" class="hero-btn-outline">Explore Library</a>
+            <button class="hero-btn-outline" id="heroInstallBtn">Install App</button>
+          </div>
+
+          <div class="hero-stats" aria-label="Library highlights">
+            <div class="stat-item">
+              <span class="stat-value" id="statLanguages">9</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value" id="statBooks">9</span>
+              <span class="stat-label">Storybooks</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">Bilingual</span>
+              <span class="stat-label">Instant Translate</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">Audio</span>
+              <span class="stat-label">Read Aloud</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Continue Reading Banner (hidden until user reads a story) -->
+      <div class="continue-banner hidden" id="continueBanner">
+        <div class="continue-inner">
+          <img id="continueCover" src="assets/cover-en.jpg" alt="" class="continue-cover" />
+          <div class="continue-info">
+            <span class="continue-eyebrow">Continue Reading</span>
+            <h3 id="continueTitle" class="continue-title">Story Title</h3>
+            <p id="continueMeta" class="continue-meta">Page 1 of 5</p>
+            <div class="continue-progress-track">
+              <div class="continue-progress-bar" id="continueProgressBar"></div>
+            </div>
+          </div>
+          <button class="hero-btn-gold continue-btn" id="continueReadBtn">Resume</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Library Shelf Section -->
+    <section class="library-section" id="librarySection">
+      <div class="library-header">
+        <div>
+          <h2 class="section-title">The Storybook Collection</h2>
+          <p class="section-subtitle">Choose a language below and step inside a handcrafted world of words.</p>
+        </div>
+
+        <div class="library-controls">
+          <label class="select-pill" aria-label="Filter by genre">
+            <span class="select-label">Genre</span>
+            <select id="genreSelect">
+              <option value="all">All Genres</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <!-- Language Filter Pills -->
+      <div class="language-pills" id="languagePills" role="tablist" aria-label="Filter stories by language"></div>
+
+      <!-- Active Filter Indicator -->
+      <div class="results-bar">
+        <span id="resultsCountText">Showing 9 storybooks</span>
+        <button class="link-reset hidden" id="clearFiltersBtn">Reset filters</button>
+      </div>
+
+      <!-- Bookshelf Grid -->
+      <div class="books-grid" id="booksGrid"></div>
+
+      <!-- Empty State -->
+      <div class="empty-state hidden" id="emptyState">
+        <div class="empty-icon">📖</div>
+        <h3>No storybooks match your search</h3>
+        <p>Try picking another language, clearing your search, or add your own custom storybook.</p>
+        <button class="hero-btn-gold" id="emptyResetBtn">Show All Stories</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- App Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="GEETHAVANI Emblem" class="footer-logo" />
+        <div>
+          <div class="footer-brand-name">GEETHAVANI</div>
+          <div class="footer-brand-sub">Celebrating stories across languages, scripts &amp; generations.</div>
+        </div>
+      </div>
+
+      <div class="footer-credit-plaque">
+        <span class="footer-credit-label">Creator Attribution</span>
+        <div class="footer-credit-name">Designed and Developed by Koushik Shetty</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="currentYear">2026</span> GEETHAVANI · All Storybooks End With Attribution to Koushik Shetty</span>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       IMMERSIVE STORYBOOK READER OVERLAY
+       ====================================================================== -->
+  <div class="reader-overlay hidden" id="readerOverlay" role="dialog" aria-modal="true" aria-label="Storybook Reader" data-paper="paper">
+    <!-- Reader Top Toolbar -->
+    <div class="reader-topbar">
+      <div class="reader-topbar-left">
+        <button class="reader-btn" id="closeReaderBtn" title="Back to Library (Esc)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+          <span class="reader-btn-text">Library</span>
+        </button>
+
+        <div class="reader-book-meta">
+          <div class="reader-book-title" id="readerHeaderTitle">Title</div>
+          <div class="reader-book-sub">
+            <span id="readerHeaderLang">Language</span> · <span id="readerHeaderPage">Page 1 of 5</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reader-topbar-right">
+        <button class="reader-btn" id="tocBtn" title="Chapters">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/>
+            <circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/>
+          </svg>
+          <span class="reader-btn-text">Chapters</span>
+        </button>
+
+        <button class="reader-btn" id="bilingualBtn" title="Toggle English Translation (B)" aria-pressed="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 8l6 6"/><path d="M4 14l6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/>
+            <path d="M22 22l-5-10-5 10"/><path d="M14 18h6"/>
+          </svg>
+          <span class="reader-btn-text">Translate</span>
+        </button>
+
+        <button class="reader-btn" id="audioBtn" title="Read Aloud">
+          <svg class="audio-play-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+            <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+            <path d="M18.8 5.2a9.5 9.5 0 0 1 0 13.6"/>
+          </svg>
+          <span class="audio-wave" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="reader-btn-text" id="audioBtnLabel">Listen</span>
+        </button>
+
+        <div class="font-size-group" role="group" aria-label="Font size">
+          <button class="reader-icon-btn" id="fontDecBtn" title="Smaller text">A-</button>
+          <button class="reader-icon-btn" id="fontIncBtn" title="Larger text">A+</button>
+        </div>
+
+        <div class="paper-theme-group" role="group" aria-label="Paper theme">
+          <button class="paper-dot dot-paper" data-paper="paper" title="Day Paper"></button>
+          <button class="paper-dot dot-sepia" data-paper="sepia" title="Warm Sepia"></button>
+          <button class="paper-dot dot-night" data-paper="night" title="Midnight Indigo"></button>
+        </div>
+
+        <button class="reader-icon-btn" id="bookmarkPageBtn" title="Bookmark this page" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Thin Reading Progress Hairline -->
+    <div class="reader-progress-strip">
+      <div class="reader-progress-fill" id="readerProgressFill"></div>
+    </div>
+
+    <!-- Table of Contents Drawer -->
+    <aside class="toc-drawer hidden" id="tocDrawer" aria-label="Table of Contents">
+      <div class="toc-header">
+        <div class="toc-book-mini">
+          <img id="tocCover" src="" alt="" />
+          <div>
+            <div class="toc-title" id="tocTitle">Story</div>
+            <div class="toc-sub" id="tocSub">Language</div>
+          </div>
+        </div>
+        <button class="reader-icon-btn" id="closeTocBtn" title="Close Chapters">✕</button>
+      </div>
+      <div class="toc-list" id="tocList"></div>
+      <div class="toc-credit">Designed and Developed by Koushik Shetty</div>
+    </aside>
+
+    <!-- Main Book Stage -->
+    <div class="reader-stage" id="readerStage">
+      <article class="book-sheet" id="bookSheet">
+        <!-- Page content dynamically rendered here -->
+      </article>
+    </div>
+
+    <!-- Bottom Page Turn Bar -->
+    <div class="reader-bottombar">
+      <button class="nav-page-btn" id="prevPageBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+        <span>Previous</span>
+      </button>
+
+      <div class="page-dots-wrap">
+        <div class="page-dots" id="pageDots"></div>
+        <span class="page-counter-label" id="pageCounterLabel">Chapter 1 of 5</span>
+      </div>
+
+      <button class="nav-page-btn nav-page-next" id="nextPageBtn">
+        <span id="nextBtnLabel">Next Page</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       ADD CUSTOM STORY MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop hidden" id="addStoryModal" role="dialog" aria-modal="true" aria-labelledby="addStoryModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="addStoryModalTitle">Add Your Own Storybook</h3>
+          <p>Write or paste a story in any language. It saves privately in your browser and ends with the GEETHAVANI credit.</p>
+        </div>
+        <button class="reader-icon-btn" id="closeAddModalBtn" aria-label="Close modal">✕</button>
+      </div>
+
+      <form id="addStoryForm" class="modal-form">
+        <div class="form-row">
+          <label class="form-field">
+            <span>Story Title *</span>
+            <input type="text" id="newStoryTitle" required placeholder="e.g., ನನ್ನ ಪುಟ್ಟ ಕಥೆ / My Little Tale" />
+          </label>
+          <label class="form-field">
+            <span>English Subtitle (optional)</span>
+            <input type="text" id="newStoryEnglishTitle" placeholder="e.g., My Little Tale" />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label class="form-field">
+            <span>Language *</span>
+            <select id="newStoryLang">
+              <option value="en">English</option>
+              <option value="kn">Kannada (ಕನ್ನಡ)</option>
+              <option value="hi">Hindi (हिन्दी)</option>
+              <option value="te">Telugu (తెలుగు)</option>
+              <option value="ta">Tamil (தமிழ்)</option>
+              <option value="ml">Malayalam (മലയാളം)</option>
+              <option value="tcy">Tulu (ತುಳು)</option>
+              <option value="es">Spanish (Español)</option>
+              <option value="fr">French (Français)</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span>Genre</span>
+            <input type="text" id="newStoryGenre" value="Original" placeholder="Folklore, Moral, Fantasy..." />
+          </label>
+          <label class="form-field">
+            <span>Author</span>
+            <input type="text" id="newStoryAuthor" placeholder="Author name" />
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span>Story Content * <small>(Separate pages with a line containing <code>---</code>)</small></span>
+          <textarea id="newStoryContent" rows="7" required placeholder="Page 1 paragraph 1...&#10;&#10;Page 1 paragraph 2...&#10;---&#10;Page 2 paragraph 1..."></textarea>
+        </label>
+
+        <label class="form-field">
+          <span>Moral / Closing Reflection (optional)</span>
+          <input type="text" id="newStoryMoral" placeholder="e.g., Kindness lights every road." />
+        </label>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="cancelAddModalBtn">Cancel</button>
+          <button type="submit" class="hero-btn-gold">Save &amp; Add to Library</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       INSTALL APP MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop hidden" id="installModal" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="modal-card install-modal-card">
+      <div class="modal-header">
+        <div class="install-header-brand">
+          <img src="assets/icon-192.png" alt="GEETHAVANI App Icon" class="install-app-icon" />
+          <div>
+            <h3 id="installModalTitle">Install GEETHAVANI App</h3>
+            <p>Read all 9 languages offline in a dedicated full-screen app window.</p>
+          </div>
+        </div>
+        <button class="reader-icon-btn" id="closeInstallModalBtn" aria-label="Close install modal">✕</button>
+      </div>
+
+      <div id="nativeInstallRow" class="native-install-row hidden">
+        <button class="hero-btn-gold" id="triggerNativeInstallBtn">Install GEETHAVANI Now</button>
+      </div>
+
+      <div class="install-guides">
+        <div class="install-guide-item">
+          <div class="install-guide-title">Windows PC (Edge / Chrome)</div>
+          <p>Click the <strong>Install</strong> icon in the address bar, or run <code>Launch-GEETHAVANI.vbs</code> from the project folder for a dedicated standalone app window.</p>
+        </div>
+        <div class="install-guide-item">
+          <div class="install-guide-title">Android Phone / Tablet</div>
+          <p>Open GEETHAVANI in Chrome, tap the <strong>⋮ menu</strong>, and choose <strong>Add to Home screen</strong> or <strong>Install app</strong>.</p>
+        </div>
+        <div class="install-guide-item">
+          <div class="install-guide-title">iPhone / iPad (Safari)</div>
+          <p>Tap the <strong>Share</strong> icon in Safari and select <strong>Add to Home Screen</strong> to launch GEETHAVANI like a native app.</p>
+        </div>
+      </div>
+
+      <div class="install-status-strip" id="offlineStatusText">Checking offline cache status…</div>
+      <div class="install-modal-credit">Designed and Developed by Koushik Shetty</div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="stories.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

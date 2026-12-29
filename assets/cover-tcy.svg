@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="tcySky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#351b54"/>
+      <stop offset="32%" stop-color="#8b345b"/>
+      <stop offset="62%" stop-color="#e37247"/>
+      <stop offset="82%" stop-color="#ffb857"/>
+      <stop offset="100%" stop-color="#ffe299"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff9db" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#ffca5c" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ff8c42" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b8565e"/>
+      <stop offset="34%" stop-color="#5a3466"/>
+      <stop offset="72%" stop-color="#1e425e"/>
+      <stop offset="100%" stop-color="#123042"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d69154"/>
+      <stop offset="45%" stop-color="#a8643a"/>
+      <stop offset="100%" stop-color="#4d2b1f"/>
+    </linearGradient>
+    <linearGradient id="shellGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff6cf"/>
+      <stop offset="35%" stop-color="#ffd166"/>
+      <stop offset="70%" stop-color="#e08938"/>
+      <stop offset="100%" stop-color="#874020"/>
+    </linearGradient>
+    <radialGradient id="shellGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff2a8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffae42" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffae42" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Dramatic Karavali Sunset Sky -->
+  <rect width="600" height="450" fill="url(#tcySky)"/>
+  <circle cx="300" cy="368" r="175" fill="url(#sun)"/>
+  <circle cx="300" cy="378" r="68" fill="#fff4c4"/>
+
+  <!-- Soft coral clouds -->
+  <ellipse cx="140" cy="180" rx="115" ry="18" fill="#d95f66" opacity="0.48"/>
+  <ellipse cx="465" cy="140" rx="130" ry="22" fill="#a8436d" opacity="0.42"/>
+  <ellipse cx="320" cy="240" rx="185" ry="14" fill="#ffad6b" opacity="0.35"/>
+
+  <!-- Arabian Sea -->
+  <rect y="400" width="600" height="210" fill="url(#ocean)"/>
+  <!-- Sunset shimmer -->
+  <g fill="#ffdf8a" opacity="0.72">
+    <rect x="242" y="408" width="116" height="5" rx="3"/>
+    <rect x="220" y="422" width="160" height="6" rx="3"/>
+    <rect x="250" y="440" width="102" height="5" rx="2"/>
+    <rect x="210" y="460" width="180" height="5" rx="3"/>
+    <rect x="242" y="482" width="118" height="4" rx="2"/>
+  </g>
+
+  <!-- Swaying Coastal Palms Left & Right -->
+  <g fill="#251329">
+    <path d="M22 465 C44 360 78 265 130 198 L142 204 C96 276 66 368 44 468 Z"/>
+    <path d="M134 200 Q72 150 18 178 Q72 186 128 210 Z"/>
+    <path d="M134 200 Q116 126 70 98 Q104 148 128 202 Z"/>
+    <path d="M134 200 Q186 138 250 152 Q196 170 140 206 Z"/>
+    <path d="M134 200 Q208 188 260 228 Q196 218 138 208 Z"/>
+
+    <path d="M582 475 C564 388 536 300 492 232 L480 238 C520 308 548 394 564 478 Z"/>
+    <path d="M486 235 Q434 196 382 222 Q434 226 482 246 Z"/>
+    <path d="M486 235 Q492 162 534 138 Q508 182 490 236 Z"/>
+    <path d="M486 235 Q548 192 598 208 Q548 220 492 244 Z"/>
+  </g>
+
+  <!-- Golden Wet Sand Beach -->
+  <path d="M0 548 Q160 518 330 554 T600 536 L600 800 L0 800 Z" fill="url(#sand)"/>
+  <!-- Sparkling Foam Waves -->
+  <path d="M0 548 Q160 518 330 554 T600 536" fill="none" stroke="#fff0d4" stroke-width="7" stroke-opacity="0.72"/>
+  <path d="M0 582 Q180 554 345 592 T600 572" fill="none" stroke="#ffe1b0" stroke-width="4" stroke-opacity="0.48"/>
+
+  <!-- Radiant Golden Conch Shell -->
+  <ellipse cx="300" cy="656" rx="145" ry="96" fill="url(#shellGlow)"/>
+  <g transform="translate(300,664) rotate(-14)">
+    <!-- Shadow -->
+    <ellipse cx="0" cy="48" rx="102" ry="20" fill="#2b120d" opacity="0.45"/>
+    <!-- Conch Spire & Body -->
+    <path d="M-116 0 C-88 -26 -54 -48 -14 -56 C38 -66 90 -36 108 6 C116 28 96 48 64 46 C22 44 -28 38 -68 24 C-92 16 -108 10 -116 0 Z" fill="url(#shellGold)" stroke="#fff4c4" stroke-width="2.5"/>
+    <!-- Spiral ridges -->
+    <path d="M-74 12 C-66 -18 -46 -38 -20 -46" fill="none" stroke="#8d461d" stroke-width="3" opacity="0.55"/>
+    <path d="M-44 26 C-34 -18 -8 -44 28 -48" fill="none" stroke="#8d461d" stroke-width="3" opacity="0.55"/>
+    <path d="M-4 36 C12 -8 42 -36 74 -30" fill="none" stroke="#fff6d0" stroke-width="3" opacity="0.7"/>
+    <!-- Glowing inner lip -->
+    <path d="M18 30 C44 40 82 40 94 18 C100 4 82 -10 56 -6 C36 -2 12 14 18 30 Z" fill="#ffb894" opacity="0.88"/>
+    <path d="M36 22 C54 28 76 26 82 14" fill="none" stroke="#fff8de" stroke-width="3" opacity="0.8"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#fff8d6">
+    <path d="M192 618 l3 9 l9 3 l-9 3 l-3 9 l-3-9 l-9-3 l9-3z"/>
+    <path d="M406 604 l3.5 10 l10 3.5 l-10 3.5 l-3.5 10 l-3.5-10 l-10-3.5 l10-3.5z"/>
+    <path d="M324 590 l2.5 7 l7 2.5 l-7 2.5 l-2.5 7 l-2.5-7 l-7-2.5 l7-2.5z"/>
+    <circle cx="242" cy="712" r="3" opacity="0.8"/>
+    <circle cx="378" cy="706" r="2.5" opacity="0.75"/>
+  </g>
+
+  <rect width="600" height="800" fill="none" stroke="#ffd885" stroke-opacity="0.2" stroke-width="10"/>
+</svg>
